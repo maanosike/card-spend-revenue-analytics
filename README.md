@@ -7,7 +7,8 @@ An end-to-end analysis for a fictional European spend-management fintech (**Ledg
 **SQL** for the data model and KPIs, **Python** (Pandas, scikit-learn) for the churn model and pricing simulation,
 **Tableau Public** for the stakeholder dashboard.
 
-🔗 **Live dashboard:** https://public.tableau.com/app/profile/marvellous.anosike/viz/CardSpendRevenueAnalytics/Story
+🔗 **Live dashboard:** [View the interactive dashboard on Tableau Public]
+https://public.tableau.com/app/profile/marvellous.anosike/viz/CardSpendRevenueAnalytics/Story
 
 ---
 
