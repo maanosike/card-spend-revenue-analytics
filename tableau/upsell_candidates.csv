@@ -1,0 +1,20 @@
+company_id,company_name,industry,size_band,avg_monthly_spend_eur,revenue_on_starter_eur,revenue_on_pro_eur,monthly_revenue_change_eur
+1435,Client 0435,Hospitality,201-500,74218.0,1345.3,1358.0,12.6
+1582,Client 0582,Professional Services,51-200,26963.0,522.0,619.4,97.4
+1171,Client 0171,Marketing Agency,11-50,24684.0,501.2,590.0,88.8
+1102,Client 0102,Tech & SaaS,11-50,24609.0,499.8,588.8,89.0
+1208,Client 0208,Tech & SaaS,201-500,23514.0,460.7,559.2,98.5
+1230,Client 0230,Hospitality,51-200,23181.0,615.1,640.6,25.5
+1255,Client 0255,Construction,11-50,22994.0,593.0,630.7,37.7
+1229,Client 0229,Marketing Agency,51-200,21002.0,610.1,618.9,8.8
+1274,Client 0274,Marketing Agency,51-200,20397.0,431.1,526.7,95.6
+1411,Client 0411,Hospitality,51-200,18982.0,402.0,505.5,103.5
+1304,Client 0304,Professional Services,51-200,18732.0,386.2,494.9,108.8
+1184,Client 0184,Tech & SaaS,11-50,18678.0,558.0,578.5,20.4
+1215,Client 0215,Professional Services,51-200,18569.0,377.2,489.6,112.5
+1343,Client 0343,Marketing Agency,51-200,16707.0,365.1,470.9,105.9
+1452,Client 0452,Marketing Agency,11-50,16129.0,356.5,460.5,104.0
+1393,Client 0393,E-commerce,51-200,14608.0,328.2,436.8,108.6
+1311,Client 0311,Construction,11-50,13845.0,287.0,412.4,125.4
+1493,Client 0493,Marketing Agency,51-200,12148.0,368.7,439.8,71.0
+1061,Client 0061,E-commerce,11-50,10666.0,231.3,362.1,130.8

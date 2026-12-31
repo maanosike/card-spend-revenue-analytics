@@ -1,0 +1,9 @@
+merchant_category,transactions,spend_eur,card_revenue_eur,pct_of_spend,revenue_bps,pct_foreign_currency
+Advertising,27013,22442273.0,398334.0,34.5,177.5,46.2
+Cloud & Hosting,18999,10238444.0,181359.0,15.7,177.1,54.9
+Travel - Flights,17124,8328278.0,152416.0,12.8,183.0,21.7
+Software & SaaS,54441,6586681.0,126727.0,10.1,192.4,50.8
+Travel - Hotels,17143,6285410.0,117813.0,9.7,187.4,25.6
+Office & Supplies,29514,4534366.0,61069.0,7.0,134.7,4.5
+Meals & Entertainment,54366,3350819.0,53279.0,5.2,159.0,8.5
+Fuel & Transport,36583,3280007.0,31029.0,5.0,94.6,4.2

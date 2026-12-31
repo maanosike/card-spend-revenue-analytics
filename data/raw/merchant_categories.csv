@@ -1,0 +1,9 @@
+category_id,merchant_category,interchange_rate
+1,Software & SaaS,0.014
+2,Cloud & Hosting,0.012
+3,Advertising,0.013
+4,Travel - Flights,0.016
+5,Travel - Hotels,0.016
+6,Meals & Entertainment,0.015
+7,Office & Supplies,0.013
+8,Fuel & Transport,0.009

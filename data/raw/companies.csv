@@ -1,0 +1,621 @@
+company_id,company_name,industry,country,size_band,employees,plan,acquisition_channel,signup_date,cards_issued,churn_date,status
+1001,Client 0001,Professional Services,FR,11-50,8,Starter,Outbound sales,2024-11-11,2,2026-03-31,Churned
+1002,Client 0002,Hospitality,DE,51-200,80,Pro,Paid ads,2024-12-21,14,,Active
+1003,Client 0003,Tech & SaaS,ES,51-200,114,Pro,Organic search,2024-11-16,29,,Active
+1004,Client 0004,Construction,AT,1-10,6,Pro,Partner (accountant),2025-02-14,2,,Active
+1005,Client 0005,Tech & SaaS,ES,11-50,20,Pro,Paid ads,2026-03-25,5,,Active
+1006,Client 0006,Construction,ES,51-200,89,Pro,Organic search,2024-11-29,33,2025-03-31,Churned
+1007,Client 0007,Hospitality,ES,1-10,7,Starter,Paid ads,2025-05-02,2,,Active
+1008,Client 0008,Hospitality,DE,51-200,15,Pro,Partner (accountant),2024-01-06,6,,Active
+1009,Client 0009,Professional Services,FR,51-200,86,Enterprise,Organic search,2025-07-07,25,,Active
+1010,Client 0010,Professional Services,AT,11-50,29,Starter,Outbound sales,2024-08-19,7,,Active
+1011,Client 0011,Tech & SaaS,BE,11-50,30,Pro,Partner (accountant),2025-05-06,10,,Active
+1012,Client 0012,Professional Services,DE,1-10,9,Starter,Paid ads,2024-11-27,2,,Active
+1013,Client 0013,Hospitality,DE,1-10,8,Starter,Outbound sales,2025-01-14,2,2025-08-31,Churned
+1014,Client 0014,E-commerce,IE,11-50,27,Starter,Organic search,2024-04-18,7,,Active
+1015,Client 0015,Marketing Agency,AT,11-50,27,Pro,Organic search,2025-04-05,7,,Active
+1016,Client 0016,Hospitality,ES,11-50,30,Enterprise,Outbound sales,2026-02-04,6,,Active
+1017,Client 0017,Professional Services,AT,201-500,234,Enterprise,Paid ads,2025-09-01,49,,Active
+1018,Client 0018,Hospitality,ES,51-200,88,Pro,Organic search,2025-03-02,35,,Active
+1019,Client 0019,Tech & SaaS,BE,11-50,31,Pro,Partner (accountant),2026-04-26,10,,Active
+1020,Client 0020,Tech & SaaS,DE,201-500,444,Pro,Partner (accountant),2025-07-22,122,,Active
+1021,Client 0021,Construction,FR,1-10,5,Starter,Partner (accountant),2025-09-05,2,2026-03-31,Churned
+1022,Client 0022,Construction,ES,1-10,5,Starter,Organic search,2024-10-11,2,2025-05-31,Churned
+1023,Client 0023,Hospitality,DE,11-50,26,Starter,Organic search,2025-11-16,5,,Active
+1024,Client 0024,Marketing Agency,IT,1-10,8,Starter,Paid ads,2024-12-26,3,,Active
+1025,Client 0025,Marketing Agency,DE,1-10,5,Starter,Organic search,2024-07-13,2,,Active
+1026,Client 0026,Marketing Agency,IT,11-50,36,Starter,Organic search,2026-01-23,12,,Active
+1027,Client 0027,Construction,AT,11-50,17,Starter,Partner (accountant),2025-07-31,3,2026-10-31,Churned
+1028,Client 0028,Marketing Agency,FR,201-500,264,Pro,Paid ads,2025-04-14,59,,Active
+1029,Client 0029,Hospitality,IE,11-50,23,Pro,Organic search,2025-12-14,6,,Active
+1030,Client 0030,Professional Services,ES,11-50,30,Pro,Outbound sales,2025-08-19,9,2026-07-31,Churned
+1031,Client 0031,Construction,IT,11-50,32,Starter,Paid ads,2026-01-29,8,2026-06-30,Churned
+1032,Client 0032,Marketing Agency,DE,1-10,3,Starter,Outbound sales,2025-02-26,2,2025-10-31,Churned
+1033,Client 0033,Construction,DE,1-10,4,Pro,Partner (accountant),2026-09-26,2,,Active
+1034,Client 0034,Marketing Agency,IT,1-10,6,Starter,Partner (accountant),2025-07-11,2,,Active
+1035,Client 0035,Marketing Agency,BE,51-200,72,Pro,Paid ads,2025-04-15,15,,Active
+1036,Client 0036,Tech & SaaS,ES,1-10,3,Starter,Partner (accountant),2026-06-16,2,,Active
+1037,Client 0037,Tech & SaaS,BE,11-50,32,Pro,Organic search,2026-09-26,8,,Active
+1038,Client 0038,Marketing Agency,DE,1-10,6,Pro,Organic search,2024-09-24,2,2026-07-31,Churned
+1039,Client 0039,Tech & SaaS,BE,51-200,103,Starter,Outbound sales,2024-08-20,31,2026-01-31,Churned
+1040,Client 0040,Construction,AT,1-10,5,Pro,Organic search,2025-06-03,2,,Active
+1041,Client 0041,E-commerce,ES,1-10,7,Starter,Paid ads,2024-03-12,2,,Active
+1042,Client 0042,Tech & SaaS,FR,51-200,83,Pro,Partner (accountant),2025-11-18,35,,Active
+1043,Client 0043,Hospitality,IT,11-50,33,Pro,Paid ads,2025-11-09,13,,Active
+1044,Client 0044,E-commerce,DE,51-200,65,Enterprise,Paid ads,2024-03-27,16,,Active
+1045,Client 0045,Professional Services,ES,11-50,18,Starter,Outbound sales,2024-09-25,7,,Active
+1046,Client 0046,Professional Services,IT,51-200,95,Pro,Organic search,2026-08-20,34,,Active
+1047,Client 0047,Construction,NL,1-10,4,Starter,Organic search,2024-06-29,2,2025-06-30,Churned
+1048,Client 0048,Tech & SaaS,DE,11-50,30,Starter,Outbound sales,2025-05-13,13,2025-07-31,Churned
+1049,Client 0049,E-commerce,DE,11-50,26,Pro,Organic search,2025-11-11,5,,Active
+1050,Client 0050,Marketing Agency,DE,51-200,65,Starter,Paid ads,2024-09-02,23,,Active
+1051,Client 0051,Professional Services,AT,11-50,25,Starter,Outbound sales,2024-12-04,8,,Active
+1052,Client 0052,Hospitality,DE,11-50,22,Pro,Paid ads,2026-01-30,9,2026-11-30,Churned
+1053,Client 0053,Tech & SaaS,DE,1-10,7,Pro,Outbound sales,2025-02-28,2,,Active
+1054,Client 0054,Hospitality,DE,11-50,20,Pro,Outbound sales,2026-03-26,8,2026-05-31,Churned
+1055,Client 0055,E-commerce,NL,11-50,21,Starter,Outbound sales,2024-02-29,3,2025-10-31,Churned
+1056,Client 0056,Hospitality,NL,1-10,8,Starter,Organic search,2025-09-22,2,,Active
+1057,Client 0057,Hospitality,AT,51-200,150,Starter,Organic search,2024-12-06,31,2026-08-31,Churned
+1058,Client 0058,Marketing Agency,AT,11-50,39,Pro,Partner (accountant),2026-07-05,12,,Active
+1059,Client 0059,Marketing Agency,IE,201-500,285,Enterprise,Outbound sales,2025-03-15,78,,Active
+1060,Client 0060,Construction,BE,11-50,26,Pro,Organic search,2024-03-29,4,,Active
+1061,Client 0061,E-commerce,FR,11-50,36,Starter,Organic search,2026-04-16,7,,Active
+1062,Client 0062,E-commerce,DE,11-50,24,Starter,Organic search,2025-06-11,7,2025-08-31,Churned
+1063,Client 0063,Marketing Agency,IE,11-50,17,Pro,Organic search,2024-02-29,4,,Active
+1064,Client 0064,Marketing Agency,DE,1-10,6,Starter,Paid ads,2026-01-12,2,,Active
+1065,Client 0065,Hospitality,ES,11-50,28,Pro,Paid ads,2025-08-06,8,,Active
+1066,Client 0066,E-commerce,DE,1-10,4,Starter,Partner (accountant),2026-07-05,2,2026-10-31,Churned
+1067,Client 0067,Tech & SaaS,AT,11-50,12,Starter,Organic search,2025-12-03,4,,Active
+1068,Client 0068,Hospitality,DE,1-10,3,Starter,Organic search,2025-10-03,2,,Active
+1069,Client 0069,Tech & SaaS,FR,201-500,335,Enterprise,Organic search,2024-08-09,86,,Active
+1070,Client 0070,Hospitality,DE,1-10,4,Pro,Organic search,2025-08-25,2,,Active
+1071,Client 0071,Construction,AT,11-50,23,Pro,Organic search,2024-06-19,5,,Active
+1072,Client 0072,E-commerce,ES,11-50,26,Starter,Outbound sales,2025-01-23,6,2025-05-31,Churned
+1073,Client 0073,E-commerce,ES,51-200,106,Pro,Paid ads,2025-03-08,27,2025-12-31,Churned
+1074,Client 0074,Tech & SaaS,DE,11-50,22,Starter,Organic search,2025-07-25,4,2026-04-30,Churned
+1075,Client 0075,E-commerce,DE,1-10,6,Starter,Partner (accountant),2024-07-28,2,,Active
+1076,Client 0076,Hospitality,AT,51-200,65,Pro,Outbound sales,2025-07-08,11,,Active
+1077,Client 0077,Hospitality,IT,201-500,249,Pro,Partner (accountant),2024-11-20,102,,Active
+1078,Client 0078,Hospitality,IT,201-500,193,Pro,Partner (accountant),2026-06-24,60,,Active
+1079,Client 0079,Construction,IE,11-50,33,Starter,Paid ads,2026-09-17,5,,Active
+1080,Client 0080,Professional Services,NL,1-10,5,Starter,Paid ads,2026-04-07,2,2026-06-30,Churned
+1081,Client 0081,Construction,DE,1-10,4,Starter,Paid ads,2024-08-23,2,,Active
+1082,Client 0082,Marketing Agency,ES,201-500,250,Enterprise,Outbound sales,2026-01-07,49,,Active
+1083,Client 0083,Hospitality,DE,11-50,23,Starter,Outbound sales,2026-09-09,6,2026-11-30,Churned
+1084,Client 0084,Professional Services,NL,1-10,7,Starter,Paid ads,2026-07-12,2,,Active
+1085,Client 0085,E-commerce,FR,51-200,46,Pro,Outbound sales,2026-05-22,8,2026-11-30,Churned
+1086,Client 0086,Construction,NL,11-50,17,Pro,Partner (accountant),2024-03-07,6,2026-05-31,Churned
+1087,Client 0087,Professional Services,BE,11-50,22,Starter,Partner (accountant),2024-05-30,6,,Active
+1088,Client 0088,E-commerce,AT,11-50,43,Pro,Organic search,2026-02-08,15,,Active
+1089,Client 0089,Hospitality,FR,11-50,32,Starter,Organic search,2024-11-02,9,2025-03-31,Churned
+1090,Client 0090,E-commerce,AT,1-10,5,Starter,Organic search,2025-04-08,2,,Active
+1091,Client 0091,Hospitality,AT,1-10,7,Starter,Outbound sales,2025-04-28,2,,Active
+1092,Client 0092,Marketing Agency,IT,51-200,145,Pro,Outbound sales,2026-01-21,40,2026-11-30,Churned
+1093,Client 0093,E-commerce,NL,11-50,23,Starter,Outbound sales,2026-01-11,6,2026-08-31,Churned
+1094,Client 0094,Marketing Agency,BE,11-50,22,Pro,Outbound sales,2024-10-23,5,,Active
+1095,Client 0095,Marketing Agency,NL,11-50,34,Pro,Outbound sales,2026-03-02,13,,Active
+1096,Client 0096,Tech & SaaS,DE,51-200,103,Pro,Paid ads,2025-04-12,23,,Active
+1097,Client 0097,Professional Services,DE,1-10,7,Starter,Partner (accountant),2025-08-06,2,,Active
+1098,Client 0098,Marketing Agency,ES,11-50,21,Pro,Organic search,2026-04-04,5,,Active
+1099,Client 0099,Hospitality,FR,1-10,9,Starter,Partner (accountant),2024-10-11,3,2025-03-31,Churned
+1100,Client 0100,Hospitality,FR,1-10,9,Pro,Organic search,2024-02-05,3,,Active
+1101,Client 0101,Marketing Agency,FR,201-500,327,Pro,Outbound sales,2025-10-17,104,,Active
+1102,Client 0102,Tech & SaaS,DE,11-50,30,Starter,Outbound sales,2024-10-18,7,,Active
+1103,Client 0103,Construction,DE,11-50,9,Starter,Organic search,2024-09-16,3,2026-04-30,Churned
+1104,Client 0104,Construction,DE,11-50,29,Starter,Partner (accountant),2025-05-03,11,2025-12-31,Churned
+1105,Client 0105,E-commerce,ES,51-200,84,Pro,Outbound sales,2026-05-27,18,,Active
+1106,Client 0106,Construction,DE,11-50,28,Starter,Organic search,2026-05-01,9,,Active
+1107,Client 0107,Tech & SaaS,FR,11-50,30,Pro,Partner (accountant),2025-12-31,10,,Active
+1108,Client 0108,E-commerce,BE,51-200,80,Enterprise,Paid ads,2024-09-27,21,2026-08-31,Churned
+1109,Client 0109,Marketing Agency,ES,11-50,12,Starter,Partner (accountant),2026-08-02,2,,Active
+1110,Client 0110,Professional Services,AT,11-50,27,Pro,Outbound sales,2026-04-03,8,,Active
+1111,Client 0111,Tech & SaaS,IT,51-200,69,Starter,Partner (accountant),2024-02-07,14,,Active
+1112,Client 0112,Marketing Agency,IE,201-500,252,Enterprise,Organic search,2024-09-01,65,,Active
+1113,Client 0113,Tech & SaaS,DE,1-10,4,Starter,Partner (accountant),2024-05-01,2,,Active
+1114,Client 0114,Construction,FR,201-500,251,Pro,Partner (accountant),2024-10-30,110,2026-03-31,Churned
+1115,Client 0115,E-commerce,BE,1-10,2,Pro,Organic search,2025-11-08,2,,Active
+1116,Client 0116,Construction,FR,51-200,122,Pro,Organic search,2025-07-07,20,,Active
+1117,Client 0117,Tech & SaaS,BE,51-200,96,Starter,Paid ads,2024-05-25,29,2025-02-28,Churned
+1118,Client 0118,Construction,DE,1-10,8,Starter,Organic search,2025-10-15,3,2026-09-30,Churned
+1119,Client 0119,Professional Services,DE,11-50,39,Pro,Organic search,2025-08-17,6,,Active
+1120,Client 0120,E-commerce,BE,51-200,90,Enterprise,Partner (accountant),2026-05-30,30,,Active
+1121,Client 0121,E-commerce,FR,1-10,2,Starter,Outbound sales,2024-11-07,2,,Active
+1122,Client 0122,Hospitality,NL,11-50,18,Pro,Paid ads,2026-05-29,5,2026-11-30,Churned
+1123,Client 0123,Professional Services,BE,51-200,57,Enterprise,Partner (accountant),2025-10-18,10,,Active
+1124,Client 0124,Hospitality,DE,11-50,21,Pro,Partner (accountant),2024-09-07,7,2025-02-28,Churned
+1125,Client 0125,Marketing Agency,IE,51-200,92,Pro,Partner (accountant),2024-11-19,23,,Active
+1126,Client 0126,Professional Services,FR,1-10,2,Starter,Partner (accountant),2026-01-15,2,2026-06-30,Churned
+1127,Client 0127,Construction,DE,1-10,6,Starter,Organic search,2025-11-23,2,,Active
+1128,Client 0128,Construction,DE,11-50,13,Pro,Outbound sales,2025-09-26,2,,Active
+1129,Client 0129,E-commerce,NL,1-10,6,Pro,Organic search,2025-02-07,2,2026-01-31,Churned
+1130,Client 0130,Marketing Agency,FR,11-50,24,Starter,Organic search,2025-01-21,5,2025-08-31,Churned
+1131,Client 0131,Marketing Agency,BE,201-500,253,Pro,Paid ads,2025-07-12,50,,Active
+1132,Client 0132,Hospitality,DE,11-50,24,Starter,Partner (accountant),2026-02-15,5,,Active
+1133,Client 0133,Marketing Agency,DE,11-50,20,Pro,Partner (accountant),2024-09-10,6,2026-07-31,Churned
+1134,Client 0134,Professional Services,DE,1-10,4,Starter,Organic search,2026-06-16,2,,Active
+1135,Client 0135,Construction,ES,201-500,138,Enterprise,Outbound sales,2024-07-18,54,,Active
+1136,Client 0136,Hospitality,IT,11-50,24,Starter,Partner (accountant),2025-04-24,7,,Active
+1137,Client 0137,E-commerce,FR,201-500,435,Enterprise,Outbound sales,2024-11-05,135,,Active
+1138,Client 0138,Marketing Agency,ES,11-50,39,Pro,Paid ads,2026-07-05,14,,Active
+1139,Client 0139,Tech & SaaS,ES,11-50,34,Starter,Organic search,2024-06-24,13,2025-09-30,Churned
+1140,Client 0140,Hospitality,DE,51-200,109,Starter,Organic search,2024-05-07,35,,Active
+1141,Client 0141,E-commerce,DE,51-200,71,Pro,Partner (accountant),2025-11-14,11,2026-09-30,Churned
+1142,Client 0142,Tech & SaaS,IE,11-50,35,Pro,Paid ads,2024-06-15,10,2026-11-30,Churned
+1143,Client 0143,Tech & SaaS,DE,11-50,24,Starter,Paid ads,2026-09-15,3,,Active
+1144,Client 0144,Professional Services,BE,51-200,88,Starter,Paid ads,2026-02-03,29,,Active
+1145,Client 0145,E-commerce,NL,11-50,22,Starter,Organic search,2026-05-31,3,,Active
+1146,Client 0146,Tech & SaaS,DE,201-500,287,Pro,Paid ads,2024-11-01,89,,Active
+1147,Client 0147,Hospitality,DE,1-10,5,Pro,Organic search,2026-01-16,2,2026-12-31,Churned
+1148,Client 0148,Marketing Agency,DE,11-50,24,Pro,Outbound sales,2025-08-08,9,,Active
+1149,Client 0149,E-commerce,DE,11-50,16,Enterprise,Organic search,2025-02-27,2,,Active
+1150,Client 0150,Construction,FR,201-500,248,Enterprise,Outbound sales,2025-05-12,86,,Active
+1151,Client 0151,E-commerce,FR,1-10,10,Starter,Outbound sales,2024-01-17,3,,Active
+1152,Client 0152,Tech & SaaS,NL,51-200,88,Starter,Paid ads,2024-05-25,20,2025-04-30,Churned
+1153,Client 0153,Construction,FR,11-50,23,Pro,Partner (accountant),2024-05-04,7,2025-01-31,Churned
+1154,Client 0154,E-commerce,DE,51-200,104,Pro,Partner (accountant),2026-01-24,25,,Active
+1155,Client 0155,Construction,DE,11-50,30,Pro,Paid ads,2024-09-26,6,2025-08-31,Churned
+1156,Client 0156,Marketing Agency,IE,201-500,186,Enterprise,Outbound sales,2026-01-11,42,,Active
+1157,Client 0157,Professional Services,DE,11-50,23,Pro,Outbound sales,2025-12-11,3,,Active
+1158,Client 0158,Hospitality,IT,11-50,31,Starter,Organic search,2024-05-25,10,2026-01-31,Churned
+1159,Client 0159,Marketing Agency,FR,1-10,6,Starter,Outbound sales,2024-11-21,2,2025-04-30,Churned
+1160,Client 0160,Tech & SaaS,IT,1-10,6,Starter,Organic search,2024-09-16,2,,Active
+1161,Client 0161,E-commerce,DE,1-10,8,Starter,Organic search,2024-04-24,2,2025-01-31,Churned
+1162,Client 0162,E-commerce,FR,201-500,223,Pro,Paid ads,2026-03-11,87,,Active
+1163,Client 0163,Professional Services,NL,51-200,92,Starter,Paid ads,2025-01-07,28,2026-03-31,Churned
+1164,Client 0164,Hospitality,BE,1-10,5,Starter,Paid ads,2026-07-01,2,,Active
+1165,Client 0165,Hospitality,DE,11-50,36,Starter,Paid ads,2026-04-24,11,,Active
+1166,Client 0166,Construction,DE,11-50,10,Starter,Paid ads,2026-05-20,3,,Active
+1167,Client 0167,Hospitality,DE,11-50,19,Pro,Outbound sales,2026-01-10,6,,Active
+1168,Client 0168,Construction,BE,11-50,21,Pro,Outbound sales,2025-05-16,6,2026-06-30,Churned
+1169,Client 0169,Hospitality,DE,11-50,29,Pro,Paid ads,2025-03-01,7,,Active
+1170,Client 0170,Hospitality,DE,201-500,330,Enterprise,Organic search,2025-01-02,100,,Active
+1171,Client 0171,Marketing Agency,ES,11-50,35,Starter,Partner (accountant),2025-09-19,15,,Active
+1172,Client 0172,Tech & SaaS,AT,11-50,13,Starter,Organic search,2025-03-21,4,2026-11-30,Churned
+1173,Client 0173,Tech & SaaS,ES,11-50,30,Starter,Paid ads,2026-05-08,8,,Active
+1174,Client 0174,Professional Services,DE,1-10,5,Starter,Partner (accountant),2024-06-25,2,2025-04-30,Churned
+1175,Client 0175,E-commerce,FR,1-10,4,Pro,Organic search,2024-12-31,2,,Active
+1176,Client 0176,Construction,DE,11-50,29,Starter,Partner (accountant),2025-05-10,4,,Active
+1177,Client 0177,Hospitality,DE,51-200,65,Pro,Partner (accountant),2024-10-08,25,,Active
+1178,Client 0178,Construction,IE,51-200,33,Enterprise,Paid ads,2024-08-18,14,,Active
+1179,Client 0179,E-commerce,FR,51-200,80,Pro,Organic search,2025-07-15,13,,Active
+1180,Client 0180,Construction,DE,1-10,3,Starter,Paid ads,2024-06-10,2,,Active
+1181,Client 0181,Construction,BE,201-500,225,Pro,Organic search,2026-02-20,34,,Active
+1182,Client 0182,Tech & SaaS,IE,51-200,100,Pro,Outbound sales,2025-01-15,32,,Active
+1183,Client 0183,Tech & SaaS,AT,51-200,98,Pro,Partner (accountant),2026-01-20,18,2026-04-30,Churned
+1184,Client 0184,Tech & SaaS,DE,11-50,36,Starter,Paid ads,2024-03-04,11,,Active
+1185,Client 0185,Professional Services,DE,201-500,263,Pro,Outbound sales,2026-02-27,91,,Active
+1186,Client 0186,Construction,NL,1-10,3,Starter,Partner (accountant),2025-04-15,2,,Active
+1187,Client 0187,Construction,NL,1-10,4,Enterprise,Organic search,2026-05-01,2,,Active
+1188,Client 0188,Professional Services,AT,1-10,4,Starter,Paid ads,2025-11-27,2,,Active
+1189,Client 0189,Hospitality,IE,1-10,3,Starter,Paid ads,2026-03-14,2,2026-08-31,Churned
+1190,Client 0190,Marketing Agency,BE,1-10,6,Pro,Outbound sales,2025-10-13,2,2026-01-31,Churned
+1191,Client 0191,Marketing Agency,FR,1-10,4,Starter,Paid ads,2024-04-19,2,,Active
+1192,Client 0192,Tech & SaaS,NL,11-50,10,Enterprise,Paid ads,2026-09-02,2,,Active
+1193,Client 0193,Tech & SaaS,DE,1-10,7,Pro,Outbound sales,2025-01-27,2,2025-09-30,Churned
+1194,Client 0194,Professional Services,NL,11-50,24,Pro,Paid ads,2026-06-04,6,2026-12-31,Churned
+1195,Client 0195,Construction,DE,1-10,6,Starter,Outbound sales,2025-05-24,2,2025-10-31,Churned
+1196,Client 0196,Tech & SaaS,DE,11-50,25,Starter,Organic search,2025-09-25,6,2026-04-30,Churned
+1197,Client 0197,Construction,DE,1-10,7,Starter,Paid ads,2024-06-30,2,2025-03-31,Churned
+1198,Client 0198,Construction,DE,11-50,25,Starter,Organic search,2026-06-16,6,,Active
+1199,Client 0199,Tech & SaaS,DE,201-500,383,Pro,Outbound sales,2026-03-02,137,,Active
+1200,Client 0200,E-commerce,IT,11-50,28,Starter,Partner (accountant),2025-03-20,12,,Active
+1201,Client 0201,Professional Services,DE,51-200,100,Enterprise,Organic search,2025-02-23,20,2025-07-31,Churned
+1202,Client 0202,Construction,DE,11-50,28,Starter,Organic search,2026-03-09,11,,Active
+1203,Client 0203,Construction,ES,11-50,14,Enterprise,Paid ads,2024-06-14,4,,Active
+1204,Client 0204,Tech & SaaS,ES,1-10,5,Starter,Organic search,2024-10-11,2,,Active
+1205,Client 0205,Tech & SaaS,IT,11-50,23,Starter,Paid ads,2024-05-20,3,2025-09-30,Churned
+1206,Client 0206,E-commerce,IT,1-10,6,Starter,Partner (accountant),2025-06-10,2,2026-07-31,Churned
+1207,Client 0207,Marketing Agency,ES,51-200,53,Starter,Paid ads,2025-01-07,11,2025-11-30,Churned
+1208,Client 0208,Tech & SaaS,NL,201-500,417,Starter,Organic search,2026-09-06,75,,Active
+1209,Client 0209,E-commerce,IT,51-200,92,Enterprise,Paid ads,2026-06-12,31,,Active
+1210,Client 0210,Construction,DE,1-10,3,Starter,Organic search,2025-08-21,2,2025-10-31,Churned
+1211,Client 0211,Professional Services,DE,11-50,12,Starter,Outbound sales,2026-02-04,5,2026-05-31,Churned
+1212,Client 0212,Professional Services,IT,11-50,22,Starter,Organic search,2025-05-21,6,,Active
+1213,Client 0213,Professional Services,DE,1-10,5,Starter,Partner (accountant),2025-03-01,2,,Active
+1214,Client 0214,Marketing Agency,NL,11-50,19,Starter,Paid ads,2026-02-26,4,,Active
+1215,Client 0215,Professional Services,DE,51-200,92,Starter,Partner (accountant),2024-12-27,19,,Active
+1216,Client 0216,Hospitality,FR,11-50,20,Pro,Partner (accountant),2024-11-08,6,,Active
+1217,Client 0217,Tech & SaaS,AT,51-200,104,Pro,Organic search,2024-05-21,44,,Active
+1218,Client 0218,Construction,ES,51-200,70,Pro,Partner (accountant),2026-04-11,12,,Active
+1219,Client 0219,E-commerce,FR,1-10,5,Starter,Outbound sales,2026-03-03,2,,Active
+1220,Client 0220,E-commerce,DE,51-200,116,Pro,Partner (accountant),2024-01-19,29,2025-08-31,Churned
+1221,Client 0221,Tech & SaaS,AT,51-200,159,Pro,Partner (accountant),2026-04-22,27,2026-09-30,Churned
+1222,Client 0222,Hospitality,ES,1-10,4,Starter,Paid ads,2024-08-26,2,,Active
+1223,Client 0223,E-commerce,FR,11-50,21,Enterprise,Organic search,2026-06-06,9,,Active
+1224,Client 0224,E-commerce,AT,11-50,18,Pro,Partner (accountant),2024-06-26,4,,Active
+1225,Client 0225,Hospitality,IT,11-50,30,Starter,Outbound sales,2024-06-07,11,,Active
+1226,Client 0226,Hospitality,IE,1-10,3,Starter,Organic search,2024-09-14,2,2025-05-31,Churned
+1227,Client 0227,Tech & SaaS,ES,11-50,21,Starter,Organic search,2026-07-22,4,2026-12-31,Churned
+1228,Client 0228,Marketing Agency,BE,11-50,24,Starter,Paid ads,2026-08-03,10,,Active
+1229,Client 0229,Marketing Agency,NL,51-200,63,Starter,Partner (accountant),2025-10-22,23,,Active
+1230,Client 0230,Hospitality,IT,51-200,64,Starter,Paid ads,2024-01-24,21,,Active
+1231,Client 0231,Tech & SaaS,AT,11-50,21,Enterprise,Outbound sales,2025-09-09,4,,Active
+1232,Client 0232,Tech & SaaS,DE,51-200,33,Pro,Partner (accountant),2024-10-25,7,2026-11-30,Churned
+1233,Client 0233,Hospitality,FR,51-200,50,Enterprise,Outbound sales,2025-12-31,9,2026-11-30,Churned
+1234,Client 0234,Construction,ES,51-200,78,Pro,Partner (accountant),2025-07-28,32,,Active
+1235,Client 0235,E-commerce,DE,1-10,6,Starter,Partner (accountant),2026-05-25,2,,Active
+1236,Client 0236,Marketing Agency,IT,1-10,5,Starter,Outbound sales,2025-12-04,2,,Active
+1237,Client 0237,Tech & SaaS,IT,11-50,11,Starter,Organic search,2024-11-10,3,,Active
+1238,Client 0238,E-commerce,BE,1-10,5,Starter,Partner (accountant),2026-02-12,2,,Active
+1239,Client 0239,Professional Services,FR,11-50,30,Starter,Organic search,2024-08-28,11,,Active
+1240,Client 0240,Professional Services,FR,201-500,326,Enterprise,Partner (accountant),2025-01-18,104,,Active
+1241,Client 0241,E-commerce,BE,11-50,24,Starter,Organic search,2024-08-23,10,,Active
+1242,Client 0242,Tech & SaaS,FR,1-10,4,Starter,Partner (accountant),2024-08-08,2,,Active
+1243,Client 0243,Marketing Agency,AT,11-50,29,Starter,Paid ads,2025-02-06,5,,Active
+1244,Client 0244,Marketing Agency,FR,11-50,20,Pro,Partner (accountant),2026-05-02,5,,Active
+1245,Client 0245,Hospitality,DE,1-10,3,Starter,Partner (accountant),2025-03-20,2,2025-09-30,Churned
+1246,Client 0246,Tech & SaaS,DE,11-50,18,Pro,Outbound sales,2024-05-02,7,2025-07-31,Churned
+1247,Client 0247,Construction,DE,1-10,8,Starter,Outbound sales,2026-01-20,2,,Active
+1248,Client 0248,Construction,FR,11-50,26,Starter,Paid ads,2024-03-06,5,,Active
+1249,Client 0249,E-commerce,DE,51-200,121,Pro,Partner (accountant),2025-07-16,28,,Active
+1250,Client 0250,Marketing Agency,AT,11-50,21,Starter,Organic search,2024-08-19,4,,Active
+1251,Client 0251,Tech & SaaS,IE,11-50,32,Pro,Organic search,2026-06-23,6,,Active
+1252,Client 0252,E-commerce,DE,11-50,20,Enterprise,Partner (accountant),2025-05-07,5,2025-09-30,Churned
+1253,Client 0253,Construction,DE,1-10,5,Starter,Outbound sales,2025-02-17,2,2025-12-31,Churned
+1254,Client 0254,Marketing Agency,DE,1-10,10,Starter,Partner (accountant),2026-07-31,3,,Active
+1255,Client 0255,Construction,BE,11-50,30,Starter,Paid ads,2025-04-02,12,,Active
+1256,Client 0256,Marketing Agency,DE,11-50,21,Pro,Partner (accountant),2025-12-29,9,,Active
+1257,Client 0257,Marketing Agency,ES,1-10,5,Pro,Partner (accountant),2025-03-12,2,2026-06-30,Churned
+1258,Client 0258,Hospitality,DE,51-200,98,Pro,Partner (accountant),2025-07-17,31,,Active
+1259,Client 0259,Professional Services,DE,11-50,34,Starter,Paid ads,2025-05-12,11,,Active
+1260,Client 0260,Professional Services,DE,1-10,5,Starter,Outbound sales,2025-06-05,2,2026-04-30,Churned
+1261,Client 0261,Professional Services,ES,1-10,2,Starter,Paid ads,2025-03-12,2,,Active
+1262,Client 0262,Professional Services,DE,51-200,82,Enterprise,Outbound sales,2025-11-24,17,,Active
+1263,Client 0263,Professional Services,AT,1-10,6,Starter,Partner (accountant),2025-04-20,2,2026-10-31,Churned
+1264,Client 0264,Construction,NL,1-10,6,Starter,Partner (accountant),2025-09-18,2,,Active
+1265,Client 0265,Marketing Agency,DE,1-10,8,Starter,Outbound sales,2025-12-26,3,,Active
+1266,Client 0266,Construction,DE,1-10,6,Starter,Outbound sales,2024-12-02,2,2026-02-28,Churned
+1267,Client 0267,Tech & SaaS,ES,201-500,348,Enterprise,Outbound sales,2024-06-19,108,,Active
+1268,Client 0268,Marketing Agency,ES,1-10,4,Starter,Paid ads,2024-04-02,2,,Active
+1269,Client 0269,Marketing Agency,DE,11-50,31,Enterprise,Paid ads,2025-08-21,7,,Active
+1270,Client 0270,Tech & SaaS,DE,51-200,146,Starter,Partner (accountant),2024-07-19,62,2025-03-31,Churned
+1271,Client 0271,Construction,FR,11-50,30,Starter,Outbound sales,2024-12-24,7,,Active
+1272,Client 0272,E-commerce,BE,1-10,6,Starter,Partner (accountant),2026-02-21,2,2026-07-31,Churned
+1273,Client 0273,Construction,NL,11-50,26,Pro,Organic search,2025-04-06,9,,Active
+1274,Client 0274,Marketing Agency,AT,51-200,138,Starter,Organic search,2025-09-26,40,,Active
+1275,Client 0275,Hospitality,ES,11-50,18,Starter,Paid ads,2024-05-28,6,,Active
+1276,Client 0276,Tech & SaaS,NL,51-200,87,Pro,Partner (accountant),2026-03-08,17,2026-11-30,Churned
+1277,Client 0277,Professional Services,NL,1-10,6,Starter,Outbound sales,2025-08-17,2,2026-10-31,Churned
+1278,Client 0278,Hospitality,ES,51-200,110,Pro,Paid ads,2024-02-14,40,,Active
+1279,Client 0279,Hospitality,NL,51-200,78,Starter,Paid ads,2025-04-14,20,2025-06-30,Churned
+1280,Client 0280,Professional Services,IT,51-200,98,Enterprise,Paid ads,2026-06-19,39,,Active
+1281,Client 0281,Hospitality,DE,11-50,22,Starter,Organic search,2025-04-17,4,,Active
+1282,Client 0282,E-commerce,DE,11-50,25,Pro,Organic search,2025-01-17,5,,Active
+1283,Client 0283,E-commerce,AT,1-10,5,Starter,Paid ads,2024-01-29,2,,Active
+1284,Client 0284,Tech & SaaS,FR,11-50,16,Starter,Paid ads,2026-07-15,4,,Active
+1285,Client 0285,Construction,AT,51-200,89,Starter,Outbound sales,2024-08-12,16,2025-08-31,Churned
+1286,Client 0286,Construction,BE,1-10,7,Starter,Organic search,2025-08-17,2,,Active
+1287,Client 0287,Tech & SaaS,NL,1-10,4,Starter,Outbound sales,2025-03-02,2,2025-09-30,Churned
+1288,Client 0288,Professional Services,DE,11-50,23,Starter,Organic search,2025-07-01,5,,Active
+1289,Client 0289,Professional Services,IT,51-200,107,Pro,Paid ads,2024-04-30,33,2025-03-31,Churned
+1290,Client 0290,Marketing Agency,ES,51-200,61,Pro,Partner (accountant),2026-03-29,24,,Active
+1291,Client 0291,Professional Services,DE,1-10,6,Starter,Organic search,2024-06-10,2,2026-12-31,Churned
+1292,Client 0292,Hospitality,AT,1-10,4,Pro,Outbound sales,2025-09-17,2,,Active
+1293,Client 0293,Construction,NL,51-200,120,Starter,Outbound sales,2024-09-12,53,2025-03-31,Churned
+1294,Client 0294,Hospitality,DE,11-50,42,Starter,Outbound sales,2025-11-05,10,2026-04-30,Churned
+1295,Client 0295,Professional Services,DE,51-200,144,Enterprise,Organic search,2024-04-04,59,,Active
+1296,Client 0296,Hospitality,DE,201-500,261,Enterprise,Partner (accountant),2024-06-06,82,,Active
+1297,Client 0297,Hospitality,ES,201-500,342,Pro,Partner (accountant),2026-06-21,71,,Active
+1298,Client 0298,Construction,AT,51-200,93,Pro,Outbound sales,2025-08-27,17,2026-05-31,Churned
+1299,Client 0299,E-commerce,DE,51-200,92,Pro,Organic search,2026-03-23,22,,Active
+1300,Client 0300,Professional Services,DE,11-50,36,Starter,Organic search,2024-12-22,6,2025-03-31,Churned
+1301,Client 0301,E-commerce,ES,11-50,15,Pro,Outbound sales,2026-02-01,5,,Active
+1302,Client 0302,Marketing Agency,FR,1-10,7,Pro,Organic search,2024-03-16,2,2025-11-30,Churned
+1303,Client 0303,Professional Services,FR,51-200,88,Pro,Organic search,2025-12-18,14,,Active
+1304,Client 0304,Professional Services,AT,51-200,128,Starter,Organic search,2024-05-13,52,,Active
+1305,Client 0305,Hospitality,BE,51-200,95,Enterprise,Partner (accountant),2025-10-05,31,2025-12-31,Churned
+1306,Client 0306,Tech & SaaS,IE,11-50,19,Starter,Paid ads,2025-04-24,5,,Active
+1307,Client 0307,Professional Services,IT,11-50,27,Pro,Partner (accountant),2025-09-23,5,,Active
+1308,Client 0308,Professional Services,DE,11-50,30,Pro,Outbound sales,2024-09-19,8,,Active
+1309,Client 0309,Professional Services,DE,1-10,6,Starter,Organic search,2024-04-15,2,2025-10-31,Churned
+1310,Client 0310,Tech & SaaS,NL,51-200,103,Enterprise,Outbound sales,2026-02-04,33,,Active
+1311,Client 0311,Construction,IE,11-50,21,Starter,Outbound sales,2025-04-06,6,,Active
+1312,Client 0312,Tech & SaaS,DE,11-50,8,Pro,Outbound sales,2024-05-02,2,,Active
+1313,Client 0313,Professional Services,NL,11-50,31,Starter,Partner (accountant),2025-02-22,9,,Active
+1314,Client 0314,Construction,FR,51-200,108,Pro,Paid ads,2024-01-14,36,2025-02-28,Churned
+1315,Client 0315,Marketing Agency,FR,11-50,26,Starter,Organic search,2026-05-29,5,,Active
+1316,Client 0316,E-commerce,DE,51-200,91,Pro,Outbound sales,2026-09-23,17,,Active
+1317,Client 0317,Marketing Agency,DE,201-500,367,Enterprise,Paid ads,2025-02-04,56,,Active
+1318,Client 0318,Construction,DE,11-50,21,Pro,Paid ads,2024-11-08,8,2026-05-31,Churned
+1319,Client 0319,Marketing Agency,DE,1-10,4,Starter,Partner (accountant),2025-09-21,2,2026-12-31,Churned
+1320,Client 0320,Construction,NL,51-200,84,Starter,Partner (accountant),2025-05-24,19,2026-03-31,Churned
+1321,Client 0321,Marketing Agency,FR,201-500,379,Pro,Partner (accountant),2026-01-27,123,,Active
+1322,Client 0322,Hospitality,IT,1-10,3,Starter,Partner (accountant),2024-07-29,2,,Active
+1323,Client 0323,Hospitality,ES,51-200,122,Enterprise,Paid ads,2025-01-14,51,,Active
+1324,Client 0324,Professional Services,IE,51-200,72,Enterprise,Partner (accountant),2024-07-27,15,,Active
+1325,Client 0325,Tech & SaaS,DE,201-500,187,Enterprise,Paid ads,2026-08-06,34,,Active
+1326,Client 0326,Hospitality,BE,1-10,8,Starter,Organic search,2025-02-06,2,,Active
+1327,Client 0327,Construction,FR,1-10,5,Starter,Outbound sales,2025-10-03,2,,Active
+1328,Client 0328,Professional Services,ES,201-500,170,Pro,Outbound sales,2026-02-28,40,,Active
+1329,Client 0329,Hospitality,AT,1-10,5,Starter,Partner (accountant),2025-09-10,2,,Active
+1330,Client 0330,Hospitality,FR,1-10,7,Starter,Organic search,2024-02-09,2,,Active
+1331,Client 0331,E-commerce,FR,11-50,33,Pro,Organic search,2026-09-15,8,,Active
+1332,Client 0332,Hospitality,ES,11-50,21,Starter,Outbound sales,2026-04-17,7,,Active
+1333,Client 0333,Professional Services,DE,51-200,100,Starter,Outbound sales,2024-11-02,15,2025-12-31,Churned
+1334,Client 0334,Tech & SaaS,NL,1-10,7,Starter,Organic search,2026-09-17,2,,Active
+1335,Client 0335,Professional Services,DE,201-500,225,Pro,Partner (accountant),2026-06-10,94,2026-09-30,Churned
+1336,Client 0336,Marketing Agency,DE,1-10,6,Starter,Organic search,2025-07-13,2,2026-03-31,Churned
+1337,Client 0337,Construction,ES,51-200,89,Starter,Paid ads,2025-03-09,28,,Active
+1338,Client 0338,E-commerce,IE,1-10,5,Starter,Partner (accountant),2024-12-26,2,2025-05-31,Churned
+1339,Client 0339,Construction,IE,11-50,21,Pro,Paid ads,2024-09-12,4,,Active
+1340,Client 0340,Marketing Agency,DE,1-10,6,Pro,Outbound sales,2024-08-21,2,,Active
+1341,Client 0341,Hospitality,DE,11-50,25,Pro,Outbound sales,2024-05-02,7,,Active
+1342,Client 0342,Marketing Agency,NL,11-50,20,Pro,Organic search,2024-07-01,6,2025-08-31,Churned
+1343,Client 0343,Marketing Agency,FR,51-200,78,Starter,Partner (accountant),2026-09-06,30,,Active
+1344,Client 0344,Hospitality,FR,11-50,33,Pro,Paid ads,2024-11-19,9,2025-12-31,Churned
+1345,Client 0345,Construction,IT,1-10,6,Starter,Organic search,2024-08-01,2,,Active
+1346,Client 0346,Tech & SaaS,IT,201-500,354,Enterprise,Paid ads,2026-05-01,127,,Active
+1347,Client 0347,E-commerce,NL,51-200,122,Starter,Paid ads,2025-08-18,26,,Active
+1348,Client 0348,Marketing Agency,ES,201-500,329,Pro,Outbound sales,2024-01-04,136,,Active
+1349,Client 0349,Hospitality,NL,1-10,10,Starter,Partner (accountant),2024-09-08,2,,Active
+1350,Client 0350,Construction,ES,11-50,18,Starter,Organic search,2026-02-24,4,,Active
+1351,Client 0351,Construction,BE,1-10,7,Starter,Organic search,2024-10-02,2,2025-03-31,Churned
+1352,Client 0352,Marketing Agency,BE,1-10,5,Starter,Outbound sales,2025-10-29,2,2026-03-31,Churned
+1353,Client 0353,Construction,IE,1-10,9,Starter,Partner (accountant),2025-08-03,2,2026-02-28,Churned
+1354,Client 0354,Marketing Agency,AT,11-50,37,Starter,Partner (accountant),2024-01-20,8,2025-04-30,Churned
+1355,Client 0355,Professional Services,DE,1-10,2,Starter,Paid ads,2024-05-07,2,,Active
+1356,Client 0356,Hospitality,FR,1-10,4,Starter,Outbound sales,2024-03-10,2,,Active
+1357,Client 0357,Construction,IT,51-200,107,Pro,Partner (accountant),2026-04-02,39,,Active
+1358,Client 0358,Construction,DE,11-50,30,Pro,Partner (accountant),2026-01-05,5,,Active
+1359,Client 0359,Tech & SaaS,ES,1-10,7,Starter,Organic search,2024-05-09,2,2025-08-31,Churned
+1360,Client 0360,E-commerce,DE,11-50,24,Starter,Partner (accountant),2025-11-04,4,,Active
+1361,Client 0361,Professional Services,DE,1-10,6,Starter,Organic search,2024-06-07,2,2026-03-31,Churned
+1362,Client 0362,Tech & SaaS,FR,11-50,29,Starter,Organic search,2024-11-09,7,2025-10-31,Churned
+1363,Client 0363,Professional Services,DE,1-10,5,Starter,Partner (accountant),2025-11-17,2,,Active
+1364,Client 0364,Marketing Agency,FR,11-50,32,Pro,Outbound sales,2026-05-11,13,,Active
+1365,Client 0365,Hospitality,DE,11-50,8,Pro,Organic search,2024-10-24,2,2025-03-31,Churned
+1366,Client 0366,Hospitality,AT,11-50,29,Pro,Paid ads,2024-07-29,9,,Active
+1367,Client 0367,Professional Services,DE,11-50,17,Pro,Organic search,2024-01-22,6,2025-07-31,Churned
+1368,Client 0368,Construction,FR,51-200,115,Pro,Partner (accountant),2025-03-02,31,2026-04-30,Churned
+1369,Client 0369,Hospitality,AT,51-200,83,Pro,Partner (accountant),2025-07-21,24,,Active
+1370,Client 0370,Tech & SaaS,NL,1-10,4,Starter,Organic search,2024-04-25,2,,Active
+1371,Client 0371,Marketing Agency,DE,1-10,6,Starter,Paid ads,2025-10-25,2,,Active
+1372,Client 0372,Construction,DE,1-10,4,Starter,Paid ads,2025-10-07,2,2026-02-28,Churned
+1373,Client 0373,Marketing Agency,ES,201-500,203,Pro,Organic search,2024-06-06,85,2025-06-30,Churned
+1374,Client 0374,E-commerce,DE,201-500,148,Pro,Paid ads,2024-03-28,23,2025-04-30,Churned
+1375,Client 0375,Hospitality,DE,1-10,5,Starter,Organic search,2024-07-15,2,,Active
+1376,Client 0376,Construction,ES,201-500,321,Starter,Organic search,2024-06-28,117,2026-07-31,Churned
+1377,Client 0377,E-commerce,NL,1-10,7,Starter,Outbound sales,2024-06-28,2,,Active
+1378,Client 0378,Marketing Agency,DE,11-50,23,Pro,Organic search,2026-02-05,6,,Active
+1379,Client 0379,E-commerce,NL,11-50,32,Pro,Paid ads,2024-08-13,7,,Active
+1380,Client 0380,Tech & SaaS,ES,201-500,281,Pro,Partner (accountant),2025-05-15,55,2025-10-31,Churned
+1381,Client 0381,Hospitality,DE,1-10,5,Starter,Paid ads,2026-02-13,2,2026-09-30,Churned
+1382,Client 0382,Tech & SaaS,DE,11-50,29,Pro,Organic search,2025-10-23,5,,Active
+1383,Client 0383,Tech & SaaS,DE,11-50,32,Starter,Outbound sales,2025-02-24,7,2026-02-28,Churned
+1384,Client 0384,Marketing Agency,AT,1-10,5,Starter,Organic search,2026-01-03,2,,Active
+1385,Client 0385,E-commerce,DE,1-10,5,Starter,Paid ads,2024-01-20,2,2026-04-30,Churned
+1386,Client 0386,Hospitality,FR,11-50,23,Starter,Outbound sales,2025-08-29,10,2026-10-31,Churned
+1387,Client 0387,Construction,DE,51-200,92,Starter,Outbound sales,2024-12-14,18,2025-07-31,Churned
+1388,Client 0388,Hospitality,IT,51-200,65,Pro,Outbound sales,2024-07-16,20,,Active
+1389,Client 0389,Construction,AT,51-200,117,Pro,Paid ads,2024-06-27,36,,Active
+1390,Client 0390,Construction,DE,51-200,79,Pro,Partner (accountant),2025-11-29,23,,Active
+1391,Client 0391,Marketing Agency,AT,51-200,102,Pro,Outbound sales,2026-08-20,38,,Active
+1392,Client 0392,Construction,IT,51-200,67,Pro,Organic search,2024-04-25,10,,Active
+1393,Client 0393,E-commerce,DE,51-200,99,Starter,Outbound sales,2024-10-29,31,,Active
+1394,Client 0394,Marketing Agency,BE,51-200,100,Pro,Organic search,2024-09-26,38,,Active
+1395,Client 0395,Hospitality,DE,11-50,21,Pro,Partner (accountant),2025-05-05,3,,Active
+1396,Client 0396,E-commerce,IT,1-10,9,Starter,Organic search,2025-03-24,2,,Active
+1397,Client 0397,Hospitality,DE,51-200,100,Starter,Organic search,2025-11-05,28,2026-05-31,Churned
+1398,Client 0398,Hospitality,FR,1-10,9,Pro,Organic search,2024-04-24,2,,Active
+1399,Client 0399,Construction,NL,201-500,360,Enterprise,Outbound sales,2025-05-20,112,2026-06-30,Churned
+1400,Client 0400,Hospitality,BE,11-50,20,Starter,Organic search,2024-04-15,6,,Active
+1401,Client 0401,Marketing Agency,AT,11-50,22,Starter,Outbound sales,2026-03-13,7,,Active
+1402,Client 0402,E-commerce,NL,201-500,316,Enterprise,Organic search,2025-10-14,132,,Active
+1403,Client 0403,Marketing Agency,DE,1-10,6,Starter,Paid ads,2026-05-30,2,,Active
+1404,Client 0404,Construction,FR,11-50,25,Starter,Organic search,2026-01-11,11,,Active
+1405,Client 0405,E-commerce,FR,1-10,5,Starter,Outbound sales,2025-11-15,2,,Active
+1406,Client 0406,Hospitality,IE,201-500,128,Pro,Organic search,2025-01-05,29,,Active
+1407,Client 0407,Tech & SaaS,ES,11-50,23,Pro,Outbound sales,2026-04-24,4,,Active
+1408,Client 0408,Hospitality,FR,51-200,30,Pro,Paid ads,2025-01-24,5,2026-07-31,Churned
+1409,Client 0409,Marketing Agency,FR,1-10,6,Starter,Outbound sales,2024-09-01,2,,Active
+1410,Client 0410,Marketing Agency,IT,51-200,70,Pro,Partner (accountant),2024-07-26,13,,Active
+1411,Client 0411,Hospitality,DE,51-200,70,Starter,Organic search,2025-05-28,24,,Active
+1412,Client 0412,Professional Services,AT,11-50,23,Starter,Paid ads,2025-06-05,8,2025-11-30,Churned
+1413,Client 0413,E-commerce,ES,201-500,302,Enterprise,Organic search,2024-09-09,100,,Active
+1414,Client 0414,E-commerce,FR,11-50,14,Starter,Paid ads,2025-08-03,3,,Active
+1415,Client 0415,Marketing Agency,IT,11-50,11,Starter,Organic search,2024-07-25,3,,Active
+1416,Client 0416,E-commerce,FR,51-200,61,Pro,Partner (accountant),2026-07-22,13,,Active
+1417,Client 0417,Marketing Agency,DE,51-200,34,Starter,Partner (accountant),2024-02-02,14,,Active
+1418,Client 0418,E-commerce,FR,11-50,17,Pro,Organic search,2024-02-10,2,,Active
+1419,Client 0419,Professional Services,DE,11-50,36,Enterprise,Organic search,2024-11-24,8,,Active
+1420,Client 0420,Marketing Agency,DE,1-10,4,Starter,Outbound sales,2026-06-27,2,,Active
+1421,Client 0421,E-commerce,FR,11-50,29,Starter,Organic search,2024-07-30,5,2025-12-31,Churned
+1422,Client 0422,Tech & SaaS,AT,51-200,52,Pro,Paid ads,2026-09-17,21,,Active
+1423,Client 0423,Hospitality,DE,1-10,6,Starter,Organic search,2024-12-02,2,2025-08-31,Churned
+1424,Client 0424,Construction,NL,51-200,81,Pro,Paid ads,2024-12-12,21,,Active
+1425,Client 0425,Hospitality,IE,1-10,5,Starter,Paid ads,2024-04-15,2,2025-11-30,Churned
+1426,Client 0426,Construction,AT,201-500,327,Enterprise,Paid ads,2025-12-26,76,,Active
+1427,Client 0427,Hospitality,BE,11-50,38,Pro,Paid ads,2026-05-17,12,,Active
+1428,Client 0428,Hospitality,ES,11-50,26,Starter,Organic search,2026-04-04,6,2026-07-31,Churned
+1429,Client 0429,Marketing Agency,NL,51-200,93,Starter,Partner (accountant),2024-05-27,15,2025-07-31,Churned
+1430,Client 0430,Tech & SaaS,NL,11-50,17,Starter,Organic search,2025-10-13,5,,Active
+1431,Client 0431,Professional Services,ES,51-200,105,Pro,Paid ads,2025-03-25,25,,Active
+1432,Client 0432,Marketing Agency,FR,1-10,5,Starter,Paid ads,2024-10-15,2,,Active
+1433,Client 0433,Construction,FR,11-50,31,Starter,Organic search,2026-02-04,11,,Active
+1434,Client 0434,Professional Services,DE,11-50,24,Pro,Partner (accountant),2025-09-14,8,,Active
+1435,Client 0435,Hospitality,DE,201-500,426,Starter,Organic search,2026-05-13,177,,Active
+1436,Client 0436,Hospitality,FR,1-10,2,Starter,Paid ads,2026-05-26,2,,Active
+1437,Client 0437,Construction,IT,11-50,22,Starter,Paid ads,2026-05-06,5,,Active
+1438,Client 0438,E-commerce,NL,11-50,31,Enterprise,Organic search,2024-04-17,9,2026-05-31,Churned
+1439,Client 0439,Construction,DE,11-50,22,Starter,Outbound sales,2025-09-11,5,2026-04-30,Churned
+1440,Client 0440,Marketing Agency,AT,1-10,4,Starter,Paid ads,2025-04-24,2,2025-11-30,Churned
+1441,Client 0441,Hospitality,DE,11-50,23,Starter,Paid ads,2024-06-24,4,2025-03-31,Churned
+1442,Client 0442,Professional Services,BE,1-10,3,Starter,Paid ads,2024-01-23,2,2025-10-31,Churned
+1443,Client 0443,Professional Services,ES,1-10,6,Starter,Outbound sales,2024-07-22,2,2026-09-30,Churned
+1444,Client 0444,Hospitality,NL,51-200,155,Enterprise,Organic search,2026-04-24,33,,Active
+1445,Client 0445,E-commerce,FR,1-10,8,Starter,Outbound sales,2025-11-15,2,,Active
+1446,Client 0446,Hospitality,AT,11-50,16,Pro,Outbound sales,2026-02-17,3,2026-08-31,Churned
+1447,Client 0447,Construction,DE,51-200,66,Starter,Organic search,2026-06-19,10,,Active
+1448,Client 0448,Hospitality,DE,51-200,79,Enterprise,Organic search,2024-02-16,21,,Active
+1449,Client 0449,Tech & SaaS,NL,11-50,32,Starter,Partner (accountant),2025-02-11,6,,Active
+1450,Client 0450,E-commerce,DE,51-200,67,Pro,Paid ads,2026-01-15,23,,Active
+1451,Client 0451,Professional Services,FR,11-50,19,Pro,Organic search,2026-01-06,4,,Active
+1452,Client 0452,Marketing Agency,NL,11-50,31,Starter,Organic search,2025-11-22,9,,Active
+1453,Client 0453,E-commerce,DE,51-200,113,Starter,Partner (accountant),2024-05-19,22,,Active
+1454,Client 0454,Hospitality,IE,11-50,22,Pro,Outbound sales,2024-05-06,6,2026-05-31,Churned
+1455,Client 0455,Hospitality,ES,11-50,16,Starter,Outbound sales,2025-03-05,6,2025-07-31,Churned
+1456,Client 0456,Construction,DE,11-50,13,Starter,Partner (accountant),2025-06-09,3,,Active
+1457,Client 0457,Marketing Agency,IT,11-50,19,Pro,Paid ads,2024-11-13,5,,Active
+1458,Client 0458,Hospitality,NL,11-50,8,Starter,Outbound sales,2025-11-20,2,2026-04-30,Churned
+1459,Client 0459,Tech & SaaS,ES,51-200,110,Pro,Partner (accountant),2024-08-10,18,,Active
+1460,Client 0460,E-commerce,IT,11-50,20,Starter,Outbound sales,2024-12-01,3,,Active
+1461,Client 0461,Tech & SaaS,IE,11-50,28,Starter,Partner (accountant),2024-04-11,11,2025-07-31,Churned
+1462,Client 0462,Marketing Agency,DE,51-200,140,Pro,Partner (accountant),2025-05-18,35,,Active
+1463,Client 0463,Construction,IE,11-50,33,Starter,Partner (accountant),2026-01-11,11,,Active
+1464,Client 0464,Marketing Agency,FR,11-50,16,Starter,Organic search,2026-09-02,4,,Active
+1465,Client 0465,E-commerce,DE,51-200,113,Pro,Organic search,2024-08-28,45,,Active
+1466,Client 0466,Hospitality,FR,11-50,33,Starter,Organic search,2025-09-27,6,2026-09-30,Churned
+1467,Client 0467,Marketing Agency,FR,51-200,69,Pro,Outbound sales,2024-02-20,20,,Active
+1468,Client 0468,Hospitality,BE,51-200,64,Starter,Outbound sales,2025-05-16,20,,Active
+1469,Client 0469,Professional Services,NL,11-50,24,Starter,Partner (accountant),2026-06-03,9,,Active
+1470,Client 0470,E-commerce,DE,51-200,46,Pro,Organic search,2024-03-06,7,2026-07-31,Churned
+1471,Client 0471,Professional Services,IT,1-10,8,Starter,Organic search,2025-01-16,2,2025-11-30,Churned
+1472,Client 0472,Hospitality,NL,11-50,6,Starter,Paid ads,2024-05-01,2,,Active
+1473,Client 0473,Marketing Agency,AT,51-200,60,Pro,Paid ads,2025-06-14,19,,Active
+1474,Client 0474,E-commerce,DE,11-50,22,Starter,Organic search,2026-04-30,4,,Active
+1475,Client 0475,Tech & SaaS,AT,11-50,23,Pro,Organic search,2025-04-12,7,,Active
+1476,Client 0476,E-commerce,BE,11-50,26,Enterprise,Partner (accountant),2026-01-12,9,2026-12-31,Churned
+1477,Client 0477,Marketing Agency,DE,11-50,27,Pro,Partner (accountant),2024-10-31,9,,Active
+1478,Client 0478,Professional Services,FR,11-50,23,Starter,Organic search,2026-04-15,4,,Active
+1479,Client 0479,Professional Services,DE,11-50,33,Starter,Paid ads,2024-08-24,9,2026-04-30,Churned
+1480,Client 0480,Marketing Agency,NL,1-10,2,Starter,Paid ads,2025-08-01,2,,Active
+1481,Client 0481,E-commerce,DE,1-10,5,Starter,Paid ads,2024-12-22,2,2025-10-31,Churned
+1482,Client 0482,Marketing Agency,BE,1-10,4,Pro,Partner (accountant),2025-07-30,2,,Active
+1483,Client 0483,Tech & SaaS,DE,11-50,25,Starter,Paid ads,2024-09-27,10,2025-07-31,Churned
+1484,Client 0484,Marketing Agency,ES,201-500,298,Pro,Outbound sales,2025-06-14,45,,Active
+1485,Client 0485,Construction,ES,11-50,18,Pro,Paid ads,2024-09-26,7,2026-10-31,Churned
+1486,Client 0486,Marketing Agency,DE,11-50,20,Pro,Paid ads,2026-01-05,3,,Active
+1487,Client 0487,E-commerce,DE,11-50,30,Starter,Partner (accountant),2024-08-15,5,,Active
+1488,Client 0488,Professional Services,BE,11-50,27,Enterprise,Outbound sales,2024-11-26,5,,Active
+1489,Client 0489,Tech & SaaS,DE,201-500,222,Pro,Outbound sales,2024-01-16,52,,Active
+1490,Client 0490,Tech & SaaS,DE,51-200,145,Pro,Organic search,2025-05-11,59,,Active
+1491,Client 0491,Tech & SaaS,DE,11-50,42,Starter,Organic search,2024-01-03,16,2025-02-28,Churned
+1492,Client 0492,Construction,NL,1-10,3,Pro,Paid ads,2025-04-14,2,,Active
+1493,Client 0493,Marketing Agency,FR,51-200,98,Starter,Outbound sales,2026-05-07,26,,Active
+1494,Client 0494,Marketing Agency,DE,11-50,43,Starter,Partner (accountant),2025-10-23,6,2026-05-31,Churned
+1495,Client 0495,Marketing Agency,NL,51-200,111,Enterprise,Partner (accountant),2025-06-07,37,2026-07-31,Churned
+1496,Client 0496,E-commerce,IT,1-10,6,Pro,Paid ads,2024-08-04,2,,Active
+1497,Client 0497,Tech & SaaS,IT,51-200,84,Enterprise,Outbound sales,2026-05-21,15,2026-11-30,Churned
+1498,Client 0498,Professional Services,NL,11-50,20,Pro,Organic search,2024-01-26,7,2025-10-31,Churned
+1499,Client 0499,Construction,DE,11-50,23,Starter,Partner (accountant),2024-07-12,3,,Active
+1500,Client 0500,Tech & SaaS,DE,1-10,5,Starter,Partner (accountant),2024-03-29,2,,Active
+1501,Client 0501,Hospitality,NL,11-50,30,Starter,Outbound sales,2024-12-21,8,2025-10-31,Churned
+1502,Client 0502,E-commerce,ES,51-200,79,Starter,Outbound sales,2024-06-28,33,2026-06-30,Churned
+1503,Client 0503,Hospitality,FR,51-200,78,Enterprise,Paid ads,2024-06-01,32,,Active
+1504,Client 0504,Professional Services,IE,11-50,15,Starter,Organic search,2026-05-07,2,,Active
+1505,Client 0505,Hospitality,DE,51-200,88,Pro,Outbound sales,2025-06-26,26,2026-08-31,Churned
+1506,Client 0506,Professional Services,AT,11-50,18,Starter,Partner (accountant),2025-12-17,4,2026-04-30,Churned
+1507,Client 0507,Marketing Agency,IT,11-50,23,Starter,Organic search,2025-06-11,6,,Active
+1508,Client 0508,Hospitality,BE,11-50,32,Starter,Organic search,2026-01-19,5,,Active
+1509,Client 0509,Hospitality,BE,1-10,6,Starter,Outbound sales,2026-01-27,2,,Active
+1510,Client 0510,Construction,DE,11-50,28,Pro,Outbound sales,2025-03-20,7,2025-09-30,Churned
+1511,Client 0511,Construction,BE,51-200,99,Pro,Partner (accountant),2026-04-23,14,,Active
+1512,Client 0512,Tech & SaaS,FR,51-200,91,Pro,Paid ads,2024-04-12,26,,Active
+1513,Client 0513,Construction,ES,1-10,5,Pro,Partner (accountant),2026-07-29,2,,Active
+1514,Client 0514,Construction,IE,51-200,81,Pro,Outbound sales,2025-04-10,13,2026-05-31,Churned
+1515,Client 0515,Professional Services,ES,51-200,110,Pro,Partner (accountant),2024-06-04,47,2025-07-31,Churned
+1516,Client 0516,Professional Services,NL,11-50,16,Pro,Partner (accountant),2026-05-12,4,,Active
+1517,Client 0517,Professional Services,DE,1-10,8,Pro,Outbound sales,2025-10-31,2,,Active
+1518,Client 0518,Construction,ES,51-200,90,Pro,Partner (accountant),2025-05-24,39,2025-09-30,Churned
+1519,Client 0519,Tech & SaaS,DE,1-10,4,Starter,Paid ads,2024-09-27,2,2025-07-31,Churned
+1520,Client 0520,Tech & SaaS,FR,11-50,21,Pro,Organic search,2025-09-23,5,,Active
+1521,Client 0521,Marketing Agency,FR,11-50,19,Enterprise,Partner (accountant),2026-03-14,4,,Active
+1522,Client 0522,E-commerce,IE,11-50,26,Starter,Outbound sales,2025-01-09,10,,Active
+1523,Client 0523,E-commerce,ES,1-10,4,Starter,Outbound sales,2024-05-30,2,,Active
+1524,Client 0524,Construction,IT,11-50,33,Pro,Organic search,2024-05-30,7,,Active
+1525,Client 0525,Professional Services,DE,11-50,19,Pro,Organic search,2026-03-04,4,,Active
+1526,Client 0526,Construction,DE,11-50,7,Starter,Partner (accountant),2025-09-18,2,,Active
+1527,Client 0527,Marketing Agency,AT,1-10,4,Starter,Outbound sales,2024-09-08,2,,Active
+1528,Client 0528,Construction,DE,201-500,111,Pro,Organic search,2025-04-29,32,,Active
+1529,Client 0529,Marketing Agency,IE,1-10,5,Pro,Partner (accountant),2024-06-16,2,,Active
+1530,Client 0530,Marketing Agency,FR,11-50,32,Starter,Organic search,2024-12-11,13,,Active
+1531,Client 0531,Hospitality,FR,1-10,7,Starter,Outbound sales,2026-03-17,2,,Active
+1532,Client 0532,Construction,NL,1-10,3,Starter,Paid ads,2024-09-15,2,,Active
+1533,Client 0533,Tech & SaaS,FR,11-50,19,Starter,Organic search,2026-08-20,5,,Active
+1534,Client 0534,Professional Services,FR,51-200,138,Enterprise,Partner (accountant),2025-11-26,41,,Active
+1535,Client 0535,Hospitality,FR,51-200,98,Starter,Paid ads,2024-02-26,23,,Active
+1536,Client 0536,Construction,IT,1-10,6,Starter,Paid ads,2024-11-13,2,2026-06-30,Churned
+1537,Client 0537,Professional Services,DE,1-10,7,Pro,Organic search,2024-11-06,2,,Active
+1538,Client 0538,Hospitality,DE,11-50,43,Starter,Paid ads,2025-07-29,15,,Active
+1539,Client 0539,Professional Services,FR,51-200,125,Pro,Organic search,2026-09-25,24,,Active
+1540,Client 0540,E-commerce,DE,11-50,26,Pro,Organic search,2024-09-16,11,,Active
+1541,Client 0541,Hospitality,FR,201-500,309,Pro,Partner (accountant),2024-06-26,68,,Active
+1542,Client 0542,Hospitality,NL,11-50,29,Pro,Organic search,2026-01-23,6,,Active
+1543,Client 0543,Hospitality,IT,11-50,20,Pro,Partner (accountant),2025-09-15,3,2026-04-30,Churned
+1544,Client 0544,Hospitality,DE,51-200,61,Starter,Outbound sales,2025-01-09,16,,Active
+1545,Client 0545,Marketing Agency,FR,51-200,91,Pro,Partner (accountant),2025-11-29,23,,Active
+1546,Client 0546,Construction,IT,11-50,17,Pro,Organic search,2025-04-23,6,,Active
+1547,Client 0547,Marketing Agency,DE,1-10,5,Starter,Outbound sales,2026-06-04,2,,Active
+1548,Client 0548,E-commerce,AT,11-50,25,Starter,Organic search,2026-07-16,5,,Active
+1549,Client 0549,Professional Services,IT,11-50,42,Starter,Paid ads,2024-11-09,16,2025-08-31,Churned
+1550,Client 0550,Professional Services,DE,1-10,4,Starter,Paid ads,2025-12-19,2,,Active
+1551,Client 0551,Hospitality,FR,11-50,24,Starter,Partner (accountant),2025-05-18,6,2025-10-31,Churned
+1552,Client 0552,Marketing Agency,IT,11-50,23,Starter,Paid ads,2026-01-06,4,,Active
+1553,Client 0553,Professional Services,NL,1-10,6,Pro,Paid ads,2025-01-03,2,,Active
+1554,Client 0554,Construction,ES,1-10,7,Pro,Partner (accountant),2024-12-05,2,,Active
+1555,Client 0555,E-commerce,IE,1-10,5,Starter,Paid ads,2024-01-20,2,,Active
+1556,Client 0556,Hospitality,ES,1-10,4,Starter,Organic search,2026-04-20,2,,Active
+1557,Client 0557,Construction,NL,201-500,142,Pro,Paid ads,2025-06-01,50,,Active
+1558,Client 0558,Tech & SaaS,AT,1-10,4,Starter,Paid ads,2025-01-20,2,2026-06-30,Churned
+1559,Client 0559,Tech & SaaS,FR,1-10,6,Starter,Organic search,2025-06-21,2,,Active
+1560,Client 0560,Construction,DE,1-10,6,Pro,Partner (accountant),2026-09-15,2,,Active
+1561,Client 0561,E-commerce,DE,11-50,17,Starter,Paid ads,2026-04-10,3,,Active
+1562,Client 0562,Construction,ES,1-10,5,Starter,Paid ads,2026-06-14,2,,Active
+1563,Client 0563,Construction,BE,11-50,25,Enterprise,Partner (accountant),2025-01-10,10,,Active
+1564,Client 0564,Tech & SaaS,ES,1-10,6,Starter,Outbound sales,2025-10-21,2,2026-08-31,Churned
+1565,Client 0565,Construction,DE,1-10,4,Pro,Partner (accountant),2025-06-06,2,,Active
+1566,Client 0566,Hospitality,IE,51-200,83,Starter,Paid ads,2026-04-11,17,2026-09-30,Churned
+1567,Client 0567,Construction,FR,1-10,2,Starter,Outbound sales,2025-12-31,2,2026-09-30,Churned
+1568,Client 0568,E-commerce,DE,11-50,16,Pro,Organic search,2025-06-28,4,,Active
+1569,Client 0569,E-commerce,NL,11-50,37,Pro,Outbound sales,2025-04-25,10,,Active
+1570,Client 0570,Marketing Agency,FR,11-50,8,Enterprise,Paid ads,2026-01-03,2,,Active
+1571,Client 0571,E-commerce,DE,51-200,80,Pro,Paid ads,2025-05-15,32,2026-02-28,Churned
+1572,Client 0572,Tech & SaaS,IT,1-10,6,Pro,Outbound sales,2024-05-04,2,2025-02-28,Churned
+1573,Client 0573,Marketing Agency,IT,201-500,248,Pro,Partner (accountant),2024-02-23,62,2025-08-31,Churned
+1574,Client 0574,Construction,IE,51-200,68,Pro,Outbound sales,2026-09-15,20,,Active
+1575,Client 0575,Marketing Agency,DE,11-50,24,Starter,Outbound sales,2024-09-15,8,,Active
+1576,Client 0576,E-commerce,BE,1-10,5,Starter,Organic search,2026-03-11,2,,Active
+1577,Client 0577,Construction,AT,11-50,24,Starter,Paid ads,2024-04-23,8,,Active
+1578,Client 0578,Professional Services,DE,11-50,10,Pro,Partner (accountant),2024-05-22,3,,Active
+1579,Client 0579,E-commerce,FR,51-200,86,Pro,Organic search,2024-01-29,16,,Active
+1580,Client 0580,Marketing Agency,ES,1-10,4,Starter,Paid ads,2024-08-30,2,2025-05-31,Churned
+1581,Client 0581,E-commerce,DE,201-500,233,Enterprise,Outbound sales,2026-09-06,54,,Active
+1582,Client 0582,Professional Services,DE,51-200,96,Starter,Organic search,2025-07-28,26,,Active
+1583,Client 0583,Professional Services,AT,1-10,7,Starter,Organic search,2024-01-10,2,,Active
+1584,Client 0584,E-commerce,DE,11-50,31,Pro,Organic search,2026-02-01,6,2026-04-30,Churned
+1585,Client 0585,Construction,NL,1-10,5,Pro,Paid ads,2026-07-22,2,,Active
+1586,Client 0586,Construction,FR,51-200,114,Pro,Organic search,2024-05-28,24,,Active
+1587,Client 0587,Tech & SaaS,BE,201-500,378,Pro,Paid ads,2025-07-04,66,2025-10-31,Churned
+1588,Client 0588,Professional Services,NL,201-500,375,Pro,Outbound sales,2026-08-18,114,,Active
+1589,Client 0589,Construction,FR,11-50,35,Pro,Paid ads,2024-11-26,13,2026-05-31,Churned
+1590,Client 0590,Construction,IE,11-50,23,Starter,Partner (accountant),2024-12-11,6,,Active
+1591,Client 0591,Marketing Agency,FR,11-50,23,Pro,Organic search,2025-09-11,9,2026-10-31,Churned
+1592,Client 0592,Marketing Agency,IT,11-50,31,Pro,Organic search,2026-09-21,8,,Active
+1593,Client 0593,E-commerce,DE,201-500,165,Pro,Outbound sales,2026-07-15,65,,Active
+1594,Client 0594,Tech & SaaS,IT,11-50,26,Pro,Paid ads,2026-01-22,4,,Active
+1595,Client 0595,Marketing Agency,IT,11-50,21,Starter,Outbound sales,2024-10-10,4,2026-12-31,Churned
+1596,Client 0596,Hospitality,AT,11-50,22,Pro,Paid ads,2025-04-30,4,,Active
+1597,Client 0597,Hospitality,NL,1-10,2,Starter,Partner (accountant),2024-06-20,2,,Active
+1598,Client 0598,Hospitality,DE,51-200,65,Pro,Partner (accountant),2024-12-28,18,2025-08-31,Churned
+1599,Client 0599,Tech & SaaS,ES,51-200,89,Pro,Organic search,2026-08-15,30,,Active
+1600,Client 0600,Professional Services,BE,11-50,31,Pro,Organic search,2024-04-06,6,,Active
+1601,Client 0601,Tech & SaaS,DE,51-200,116,Pro,Paid ads,2024-05-07,42,,Active
+1602,Client 0602,Hospitality,DE,51-200,87,Starter,Organic search,2024-03-28,38,,Active
+1603,Client 0603,Professional Services,DE,11-50,23,Enterprise,Organic search,2024-07-18,3,2025-07-31,Churned
+1604,Client 0604,Construction,BE,1-10,4,Pro,Organic search,2025-09-21,2,2026-09-30,Churned
+1605,Client 0605,Marketing Agency,DE,1-10,6,Starter,Paid ads,2025-01-09,2,,Active
+1606,Client 0606,Professional Services,DE,1-10,5,Pro,Paid ads,2026-02-12,2,,Active
+1607,Client 0607,Hospitality,DE,11-50,29,Starter,Paid ads,2025-08-21,11,,Active
+1608,Client 0608,E-commerce,BE,11-50,38,Starter,Paid ads,2026-06-26,8,2026-08-31,Churned
+1609,Client 0609,Construction,FR,201-500,277,Enterprise,Paid ads,2024-11-17,88,,Active
+1610,Client 0610,E-commerce,IT,1-10,3,Starter,Partner (accountant),2024-12-30,2,,Active
+1611,Client 0611,Marketing Agency,IT,51-200,66,Pro,Organic search,2024-02-05,18,2025-01-31,Churned
+1612,Client 0612,E-commerce,FR,51-200,50,Enterprise,Outbound sales,2026-07-26,16,,Active
+1613,Client 0613,Construction,IT,51-200,57,Pro,Paid ads,2026-04-14,12,,Active
+1614,Client 0614,Marketing Agency,FR,11-50,34,Starter,Outbound sales,2024-10-23,9,,Active
+1615,Client 0615,Professional Services,NL,1-10,6,Pro,Organic search,2024-08-21,2,,Active
+1616,Client 0616,E-commerce,DE,51-200,48,Pro,Organic search,2026-07-28,8,2026-09-30,Churned
+1617,Client 0617,Hospitality,DE,1-10,7,Pro,Organic search,2025-05-29,2,2026-04-30,Churned
+1618,Client 0618,Professional Services,ES,1-10,8,Starter,Outbound sales,2026-07-07,3,,Active
+1619,Client 0619,Tech & SaaS,DE,51-200,80,Pro,Paid ads,2024-11-11,12,,Active
+1620,Client 0620,Tech & SaaS,DE,51-200,71,Enterprise,Outbound sales,2024-06-03,31,,Active

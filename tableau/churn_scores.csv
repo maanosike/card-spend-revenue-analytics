@@ -1,0 +1,407 @@
+company_id,company_name,plan,industry,size_band,card_adoption,spend_trend,churn_risk_3m,risk_band,annual_revenue_eur,revenue_at_risk_eur
+1002,Client 0002,Pro,Hospitality,51-200,0.69,-0.223,0.004,Low,3392.612,14.336
+1003,Client 0003,Pro,Tech & SaaS,51-200,0.437,0.009,0.019,Low,13420.596,257.626
+1004,Client 0004,Pro,Construction,1-10,1.0,0.145,0.001,Low,3482.501,3.256
+1005,Client 0005,Pro,Tech & SaaS,11-50,0.2,2.0,0.119,Medium,2489.57,296.198
+1007,Client 0007,Starter,Hospitality,1-10,0.833,-0.356,0.002,Low,769.289,1.537
+1008,Client 0008,Pro,Hospitality,51-200,0.778,0.066,0.002,Low,3070.098,6.469
+1009,Client 0009,Enterprise,Professional Services,51-200,0.613,0.158,0.005,Low,10302.678,48.362
+1010,Client 0010,Starter,Professional Services,11-50,0.571,0.007,0.008,Low,2016.776,15.45
+1011,Client 0011,Pro,Tech & SaaS,11-50,0.667,0.399,0.005,Low,3681.6,16.668
+1012,Client 0012,Starter,Professional Services,1-10,0.5,0.072,0.021,Low,644.097,13.805
+1014,Client 0014,Starter,E-commerce,11-50,0.524,0.656,0.012,Low,1952.603,23.015
+1015,Client 0015,Pro,Marketing Agency,11-50,0.571,0.393,0.007,Low,3428.476,24.717
+1016,Client 0016,Enterprise,Hospitality,11-50,0.0,-1.0,0.187,Medium,8388.0,1568.569
+1017,Client 0017,Enterprise,Professional Services,201-500,0.034,-0.018,0.102,Medium,8500.731,867.968
+1018,Client 0018,Pro,Hospitality,51-200,0.295,0.487,0.027,Low,4623.892,123.503
+1019,Client 0019,Pro,Tech & SaaS,11-50,0.0,-1.0,0.258,High,2388.0,616.102
+1020,Client 0020,Pro,Tech & SaaS,201-500,0.301,-0.394,0.038,Low,6830.379,256.796
+1023,Client 0023,Starter,Hospitality,11-50,0.6,0.364,0.012,Low,1348.759,16.613
+1024,Client 0024,Starter,Marketing Agency,1-10,0.0,0.0,0.096,Low,588.0,56.636
+1025,Client 0025,Starter,Marketing Agency,1-10,1.0,0.289,0.001,Low,1640.821,1.641
+1026,Client 0026,Starter,Marketing Agency,11-50,0.25,-0.083,0.182,Medium,3050.07,554.956
+1028,Client 0028,Pro,Marketing Agency,201-500,0.565,0.558,0.011,Low,8707.803,96.335
+1029,Client 0029,Pro,Hospitality,11-50,0.611,0.213,0.008,Low,3342.645,27.942
+1034,Client 0034,Starter,Marketing Agency,1-10,0.167,0.0,0.083,Low,614.77,50.973
+1035,Client 0035,Pro,Marketing Agency,51-200,0.467,-0.146,0.02,Low,4047.867,82.837
+1036,Client 0036,Starter,Tech & SaaS,1-10,0.667,1.024,0.02,Low,1030.645,20.215
+1040,Client 0040,Pro,Construction,1-10,0.833,0.708,0.002,Low,2721.239,4.429
+1041,Client 0041,Starter,E-commerce,1-10,0.167,0.045,0.1,Medium,1376.401,138.267
+1042,Client 0042,Pro,Tech & SaaS,51-200,0.333,0.013,0.055,Low,7693.241,426.879
+1043,Client 0043,Pro,Hospitality,11-50,0.385,0.961,0.024,Low,3055.438,71.976
+1044,Client 0044,Enterprise,E-commerce,51-200,0.521,0.007,0.007,Low,10264.431,73.013
+1045,Client 0045,Starter,Professional Services,11-50,0.714,-0.015,0.004,Low,2325.657,9.753
+1049,Client 0049,Pro,E-commerce,11-50,0.733,-0.128,0.004,Low,2866.882,12.683
+1050,Client 0050,Starter,Marketing Agency,51-200,0.319,-0.229,0.034,Low,1923.718,65.287
+1051,Client 0051,Starter,Professional Services,11-50,0.375,0.474,0.023,Low,900.718,20.728
+1053,Client 0053,Pro,Tech & SaaS,1-10,1.0,-0.064,0.001,Low,2654.837,1.694
+1056,Client 0056,Starter,Hospitality,1-10,0.5,2.0,0.012,Low,732.585,8.479
+1058,Client 0058,Pro,Marketing Agency,11-50,0.472,2.0,0.022,Low,3770.652,84.666
+1059,Client 0059,Enterprise,Marketing Agency,201-500,0.376,0.079,0.017,Low,17293.816,294.14
+1060,Client 0060,Pro,Construction,11-50,0.5,0.123,0.008,Low,2840.606,23.737
+1061,Client 0061,Starter,E-commerce,11-50,0.714,0.112,0.008,Low,2730.281,21.282
+1063,Client 0063,Pro,Marketing Agency,11-50,0.667,-0.256,0.004,Low,2861.206,11.825
+1064,Client 0064,Starter,Marketing Agency,1-10,0.333,0.447,0.105,Medium,675.116,70.759
+1065,Client 0065,Pro,Hospitality,11-50,0.458,-0.34,0.016,Low,2857.915,44.671
+1067,Client 0067,Starter,Tech & SaaS,11-50,0.75,0.535,0.006,Low,2778.052,16.363
+1068,Client 0068,Starter,Hospitality,1-10,0.333,-0.352,0.039,Low,661.965,26.128
+1069,Client 0069,Enterprise,Tech & SaaS,201-500,0.395,0.52,0.011,Low,20236.824,217.497
+1070,Client 0070,Pro,Hospitality,1-10,0.5,-0.607,0.011,Low,2406.978,27.127
+1071,Client 0071,Pro,Construction,11-50,0.4,-0.008,0.016,Low,3059.035,47.551
+1075,Client 0075,Starter,E-commerce,1-10,0.5,-0.281,0.015,Low,1404.904,21.74
+1076,Client 0076,Pro,Hospitality,51-200,0.606,0.072,0.007,Low,3676.041,24.639
+1077,Client 0077,Pro,Hospitality,201-500,0.418,0.162,0.013,Low,6845.522,91.638
+1078,Client 0078,Pro,Hospitality,201-500,0.739,0.129,0.006,Low,14249.559,84.703
+1081,Client 0081,Starter,Construction,1-10,0.667,-0.565,0.005,Low,638.556,2.947
+1082,Client 0082,Enterprise,Marketing Agency,201-500,0.388,-0.175,0.027,Low,13559.838,370.574
+1084,Client 0084,Starter,Professional Services,1-10,0.5,0.883,0.024,Low,934.711,22.658
+1087,Client 0087,Starter,Professional Services,11-50,0.278,0.5,0.034,Low,861.882,29.728
+1088,Client 0088,Pro,E-commerce,11-50,0.044,-0.789,0.175,Medium,2462.504,429.995
+1090,Client 0090,Starter,E-commerce,1-10,0.167,-0.761,0.188,Medium,618.477,116.364
+1091,Client 0091,Starter,Hospitality,1-10,0.667,-0.007,0.006,Low,761.779,4.387
+1094,Client 0094,Pro,Marketing Agency,11-50,0.133,-0.504,0.062,Low,2438.909,150.945
+1095,Client 0095,Pro,Marketing Agency,11-50,0.436,0.144,0.028,Low,3606.42,99.685
+1096,Client 0096,Pro,Tech & SaaS,51-200,0.246,-0.267,0.063,Low,3836.542,240.737
+1097,Client 0097,Starter,Professional Services,1-10,0.0,0.0,0.133,Medium,588.0,78.097
+1098,Client 0098,Pro,Marketing Agency,11-50,0.6,-0.403,0.013,Low,2747.479,35.231
+1100,Client 0100,Pro,Hospitality,1-10,0.333,2.0,0.021,Low,2436.49,50.032
+1101,Client 0101,Pro,Marketing Agency,201-500,0.462,0.185,0.019,Low,9205.496,171.237
+1102,Client 0102,Starter,Tech & SaaS,11-50,0.714,0.037,0.004,Low,6509.136,29.101
+1105,Client 0105,Pro,E-commerce,51-200,0.204,1.944,0.089,Low,2862.339,253.745
+1106,Client 0106,Starter,Construction,11-50,0.741,-0.02,0.013,Low,2892.393,37.638
+1107,Client 0107,Pro,Tech & SaaS,11-50,0.0,-1.0,0.181,Medium,2388.0,432.702
+1110,Client 0110,Pro,Professional Services,11-50,0.25,0.065,0.063,Low,2876.199,180.598
+1111,Client 0111,Starter,Tech & SaaS,51-200,0.5,0.502,0.028,Low,4657.512,129.919
+1112,Client 0112,Enterprise,Marketing Agency,201-500,0.451,0.114,0.01,Low,16341.236,169.551
+1113,Client 0113,Starter,Tech & SaaS,1-10,0.833,0.463,0.002,Low,1517.304,3.268
+1115,Client 0115,Pro,E-commerce,1-10,0.5,-0.412,0.03,Low,2570.997,76.332
+1116,Client 0116,Pro,Construction,51-200,0.4,0.022,0.028,Low,3270.219,91.061
+1119,Client 0119,Pro,Professional Services,11-50,0.556,-0.201,0.009,Low,3349.72,31.318
+1120,Client 0120,Enterprise,E-commerce,51-200,0.089,-0.753,0.118,Medium,8596.004,1011.961
+1121,Client 0121,Starter,E-commerce,1-10,0.167,-0.156,0.055,Low,614.247,33.895
+1123,Client 0123,Enterprise,Professional Services,51-200,0.667,-0.224,0.004,Low,10681.934,46.066
+1125,Client 0125,Pro,Marketing Agency,51-200,0.507,0.09,0.009,Low,5167.481,46.896
+1127,Client 0127,Starter,Construction,1-10,0.0,0.0,0.152,Medium,588.0,89.232
+1128,Client 0128,Pro,Construction,11-50,0.333,-0.504,0.028,Low,2422.11,66.991
+1131,Client 0131,Pro,Marketing Agency,201-500,0.407,0.012,0.032,Low,9026.134,288.325
+1132,Client 0132,Starter,Hospitality,11-50,0.733,0.356,0.006,Low,1053.24,6.52
+1134,Client 0134,Starter,Professional Services,1-10,0.5,0.882,0.027,Low,876.053,23.429
+1135,Client 0135,Enterprise,Construction,201-500,0.741,0.596,0.002,Low,13854.656,23.125
+1136,Client 0136,Starter,Hospitality,11-50,0.619,0.899,0.005,Low,1159.25,6.255
+1137,Client 0137,Enterprise,E-commerce,201-500,0.42,0.096,0.01,Low,51035.248,511.475
+1138,Client 0138,Pro,Marketing Agency,11-50,0.595,0.08,0.023,Low,4136.001,93.335
+1140,Client 0140,Starter,Hospitality,51-200,0.333,-0.367,0.03,Low,1609.982,48.609
+1144,Client 0144,Starter,Professional Services,51-200,0.103,1.398,0.173,Medium,932.104,161.104
+1145,Client 0145,Starter,E-commerce,11-50,0.0,0.0,0.196,Medium,588.0,115.371
+1146,Client 0146,Pro,Tech & SaaS,201-500,0.483,-0.23,0.015,Low,11078.828,171.558
+1147,Client 0147,Pro,Hospitality,1-10,0.0,-1.0,0.168,Medium,2388.0,400.098
+1148,Client 0148,Pro,Marketing Agency,11-50,0.333,0.012,0.029,Low,2770.8,79.12
+1149,Client 0149,Enterprise,E-commerce,11-50,1.0,0.598,0.0,Low,12034.992,5.547
+1150,Client 0150,Enterprise,Construction,201-500,0.477,0.026,0.009,Low,11171.71,96.589
+1151,Client 0151,Starter,E-commerce,1-10,0.556,0.654,0.008,Low,1714.022,13.717
+1154,Client 0154,Pro,E-commerce,51-200,0.093,-0.455,0.179,Medium,2717.028,485.095
+1156,Client 0156,Enterprise,Marketing Agency,201-500,0.19,0.287,0.058,Low,9729.446,564.769
+1157,Client 0157,Pro,Professional Services,11-50,0.667,1.211,0.005,Low,2521.142,12.348
+1160,Client 0160,Starter,Tech & SaaS,1-10,0.0,0.0,0.096,Low,588.0,56.636
+1162,Client 0162,Pro,E-commerce,201-500,0.602,0.163,0.011,Low,17086.652,188.99
+1164,Client 0164,Starter,Hospitality,1-10,1.0,0.829,0.004,Low,1012.81,3.644
+1165,Client 0165,Starter,Hospitality,11-50,0.121,2.0,0.168,Medium,704.124,117.957
+1166,Client 0166,Starter,Construction,11-50,0.333,-0.249,0.13,Medium,752.098,97.725
+1167,Client 0167,Pro,Hospitality,11-50,0.333,0.878,0.032,Low,2676.112,85.76
+1169,Client 0169,Pro,Hospitality,11-50,0.429,-0.482,0.014,Low,2910.739,41.842
+1170,Client 0170,Enterprise,Hospitality,201-500,0.133,-0.42,0.044,Low,9476.581,420.104
+1171,Client 0171,Starter,Marketing Agency,11-50,0.689,0.069,0.007,Low,7663.375,56.262
+1173,Client 0173,Starter,Tech & SaaS,11-50,0.375,-0.547,0.136,Medium,1360.772,184.716
+1175,Client 0175,Pro,E-commerce,1-10,0.5,2.0,0.007,Low,3055.933,21.103
+1176,Client 0176,Starter,Construction,11-50,0.083,0.0,0.116,Medium,596.721,68.927
+1177,Client 0177,Pro,Hospitality,51-200,0.733,-0.21,0.003,Low,4893.679,12.968
+1178,Client 0178,Enterprise,Construction,51-200,0.5,0.084,0.007,Low,9618.444,65.315
+1179,Client 0179,Pro,E-commerce,51-200,0.359,0.101,0.039,Low,4159.775,161.883
+1180,Client 0180,Starter,Construction,1-10,0.5,-0.44,0.011,Low,768.708,8.607
+1181,Client 0181,Pro,Construction,201-500,0.265,-0.324,0.055,Low,3002.608,164.839
+1182,Client 0182,Pro,Tech & SaaS,51-200,0.677,0.174,0.004,Low,25416.439,92.517
+1184,Client 0184,Starter,Tech & SaaS,11-50,0.879,0.092,0.004,Low,7742.221,32.028
+1185,Client 0185,Pro,Professional Services,201-500,0.524,0.109,0.016,Low,13845.093,215.121
+1186,Client 0186,Starter,Construction,1-10,0.5,-0.651,0.012,Low,660.23,8.215
+1187,Client 0187,Enterprise,Construction,1-10,0.0,0.0,0.149,Medium,8388.0,1251.64
+1188,Client 0188,Starter,Professional Services,1-10,1.0,-0.344,0.004,Low,1332.539,4.705
+1191,Client 0191,Starter,Marketing Agency,1-10,0.5,-0.642,0.013,Low,663.89,8.894
+1194,Client 0194,Pro,Professional Services,11-50,0.111,0.8,0.206,Medium,2589.38,532.7
+1198,Client 0198,Starter,Construction,11-50,0.556,-0.006,0.02,Low,825.61,16.649
+1199,Client 0199,Pro,Tech & SaaS,201-500,0.494,0.266,0.029,Low,35456.407,1039.782
+1200,Client 0200,Starter,E-commerce,11-50,0.5,0.398,0.013,Low,2927.493,38.387
+1202,Client 0202,Starter,Construction,11-50,0.364,0.555,0.041,Low,1128.617,46.021
+1203,Client 0203,Enterprise,Construction,11-50,0.75,0.297,0.002,Low,8733.242,13.627
+1204,Client 0204,Starter,Tech & SaaS,1-10,0.333,2.0,0.026,Low,656.913,17.387
+1209,Client 0209,Enterprise,E-commerce,51-200,0.817,0.264,0.003,Low,15704.245,44.754
+1212,Client 0212,Starter,Professional Services,11-50,0.667,0.136,0.006,Low,2013.492,11.852
+1213,Client 0213,Starter,Professional Services,1-10,0.333,-0.181,0.07,Low,689.956,48.463
+1214,Client 0214,Starter,Marketing Agency,11-50,0.75,-0.058,0.007,Low,1733.129,12.705
+1215,Client 0215,Starter,Professional Services,51-200,0.526,0.383,0.01,Low,5341.482,52.803
+1216,Client 0216,Pro,Hospitality,11-50,0.778,1.785,0.002,Low,3221.9,5.126
+1217,Client 0217,Pro,Tech & SaaS,51-200,0.523,0.319,0.012,Low,27593.085,335.909
+1218,Client 0218,Pro,Construction,51-200,0.694,-0.31,0.007,Low,3971.531,26.86
+1219,Client 0219,Starter,E-commerce,1-10,0.5,0.58,0.02,Low,1498.233,29.811
+1222,Client 0222,Starter,Hospitality,1-10,0.5,0.222,0.01,Low,918.389,9.46
+1223,Client 0223,Enterprise,E-commerce,11-50,0.111,-0.428,0.138,Medium,8798.26,1215.456
+1224,Client 0224,Pro,E-commerce,11-50,0.667,0.504,0.006,Low,3445.572,19.327
+1225,Client 0225,Starter,Hospitality,11-50,0.788,0.142,0.002,Low,1672.837,4.129
+1227,Client 0227,Starter,Tech & SaaS,11-50,0.0,0.0,0.213,Medium,588.0,125.279
+1229,Client 0229,Starter,Marketing Agency,51-200,0.739,-0.03,0.014,Low,8512.85,117.27
+1230,Client 0230,Starter,Hospitality,51-200,0.571,-0.066,0.015,Low,7209.194,108.857
+1231,Client 0231,Enterprise,Tech & SaaS,11-50,0.167,-0.761,0.072,Low,8422.678,604.432
+1234,Client 0234,Pro,Construction,51-200,0.229,-0.21,0.045,Low,3105.564,140.389
+1235,Client 0235,Starter,E-commerce,1-10,0.5,-0.021,0.028,Low,1140.736,31.436
+1236,Client 0236,Starter,Marketing Agency,1-10,0.167,2.0,0.078,Low,715.502,55.609
+1237,Client 0237,Starter,Tech & SaaS,11-50,0.556,0.665,0.009,Low,894.318,7.715
+1238,Client 0238,Starter,E-commerce,1-10,0.5,-0.469,0.05,Low,766.771,37.99
+1239,Client 0239,Starter,Professional Services,11-50,0.364,-0.105,0.024,Low,988.298,23.423
+1240,Client 0240,Enterprise,Professional Services,201-500,0.542,-0.134,0.005,Low,25934.779,136.4
+1241,Client 0241,Starter,E-commerce,11-50,0.567,0.318,0.009,Low,3043.593,26.017
+1242,Client 0242,Starter,Tech & SaaS,1-10,0.5,0.934,0.025,Low,1982.546,50.363
+1243,Client 0243,Starter,Marketing Agency,11-50,0.667,-0.028,0.005,Low,1101.728,5.992
+1244,Client 0244,Pro,Marketing Agency,11-50,0.0,0.0,0.183,Medium,2388.0,436.385
+1247,Client 0247,Starter,Construction,1-10,0.333,0.0,0.039,Low,614.242,23.947
+1248,Client 0248,Starter,Construction,11-50,0.333,2.0,0.025,Low,907.593,23.086
+1249,Client 0249,Pro,E-commerce,51-200,0.381,-0.037,0.035,Low,3827.307,134.283
+1250,Client 0250,Starter,Marketing Agency,11-50,0.583,1.249,0.007,Low,1305.641,9.034
+1251,Client 0251,Pro,Tech & SaaS,11-50,0.389,0.424,0.038,Low,3121.132,118.722
+1254,Client 0254,Starter,Marketing Agency,1-10,0.222,0.483,0.257,High,1601.168,411.154
+1255,Client 0255,Starter,Construction,11-50,0.639,-0.35,0.012,Low,6629.201,82.738
+1256,Client 0256,Pro,Marketing Agency,11-50,0.148,-0.335,0.136,Medium,2481.356,336.892
+1258,Client 0258,Pro,Hospitality,51-200,0.226,0.813,0.042,Low,3236.96,136.314
+1259,Client 0259,Starter,Professional Services,11-50,0.333,-0.216,0.036,Low,1304.346,46.942
+1261,Client 0261,Starter,Professional Services,1-10,0.833,0.996,0.002,Low,847.627,1.536
+1262,Client 0262,Enterprise,Professional Services,51-200,0.314,0.056,0.028,Low,8965.933,250.2
+1264,Client 0264,Starter,Construction,1-10,0.333,-0.046,0.03,Low,603.675,18.237
+1265,Client 0265,Starter,Marketing Agency,1-10,0.556,-0.086,0.018,Low,1184.704,21.747
+1267,Client 0267,Enterprise,Tech & SaaS,201-500,0.491,-0.025,0.007,Low,38267.329,265.967
+1268,Client 0268,Starter,Marketing Agency,1-10,0.5,-0.287,0.014,Low,827.213,11.195
+1269,Client 0269,Enterprise,Marketing Agency,11-50,0.238,0.615,0.042,Low,8556.492,363.47
+1271,Client 0271,Starter,Construction,11-50,0.19,-0.76,0.048,Low,660.74,31.795
+1273,Client 0273,Pro,Construction,11-50,0.704,0.912,0.003,Low,3405.5,10.308
+1274,Client 0274,Starter,Marketing Agency,51-200,0.625,0.616,0.01,Low,6084.536,58.768
+1275,Client 0275,Starter,Hospitality,11-50,0.833,0.54,0.002,Low,2996.791,5.528
+1278,Client 0278,Pro,Hospitality,51-200,0.667,-0.065,0.004,Low,15624.308,58.011
+1280,Client 0280,Enterprise,Professional Services,51-200,0.53,0.612,0.015,Low,12775.23,193.849
+1281,Client 0281,Starter,Hospitality,11-50,0.417,-0.271,0.02,Low,996.797,20.04
+1282,Client 0282,Pro,E-commerce,11-50,0.267,2.0,0.04,Low,2621.877,103.927
+1283,Client 0283,Starter,E-commerce,1-10,0.5,2.0,0.024,Low,1796.496,42.732
+1284,Client 0284,Starter,Tech & SaaS,11-50,0.333,-0.331,0.053,Low,759.178,40.465
+1286,Client 0286,Starter,Construction,1-10,0.5,-0.564,0.014,Low,801.541,11.157
+1288,Client 0288,Starter,Professional Services,11-50,0.267,-0.539,0.125,Medium,676.787,84.901
+1290,Client 0290,Pro,Marketing Agency,51-200,0.569,0.136,0.013,Low,8670.182,114.914
+1291,Client 0291,Starter,Professional Services,1-10,0.0,0.0,0.096,Low,588.0,56.636
+1292,Client 0292,Pro,Hospitality,1-10,0.5,0.349,0.011,Low,2414.715,27.113
+1295,Client 0295,Enterprise,Professional Services,51-200,0.373,-0.436,0.016,Low,11125.583,172.484
+1296,Client 0296,Enterprise,Hospitality,201-500,0.211,-0.354,0.034,Low,9588.826,330.402
+1297,Client 0297,Pro,Hospitality,201-500,0.296,-0.253,0.06,Low,4103.596,245.708
+1299,Client 0299,Pro,E-commerce,51-200,0.712,-0.377,0.01,Low,6646.209,63.998
+1301,Client 0301,Pro,E-commerce,11-50,0.067,-0.934,0.204,Medium,2397.325,489.913
+1303,Client 0303,Pro,Professional Services,51-200,0.071,1.116,0.112,Medium,2447.479,274.147
+1304,Client 0304,Starter,Professional Services,51-200,0.256,-0.196,0.044,Low,5128.166,225.598
+1306,Client 0306,Starter,Tech & SaaS,11-50,0.067,0.512,0.236,Medium,690.493,162.744
+1307,Client 0307,Pro,Professional Services,11-50,0.6,0.97,0.01,Low,3104.72,29.503
+1308,Client 0308,Pro,Professional Services,11-50,0.583,0.586,0.006,Low,3926.624,23.848
+1310,Client 0310,Enterprise,Tech & SaaS,51-200,0.596,0.126,0.008,Low,24855.634,191.229
+1311,Client 0311,Starter,Construction,11-50,1.0,0.334,0.001,Low,4925.212,4.439
+1312,Client 0312,Pro,Tech & SaaS,11-50,0.5,0.24,0.014,Low,3045.098,43.511
+1313,Client 0313,Starter,Professional Services,11-50,0.481,1.518,0.011,Low,1997.204,21.321
+1315,Client 0315,Starter,Marketing Agency,11-50,0.467,-0.357,0.068,Low,1185.59,80.36
+1317,Client 0317,Enterprise,Marketing Agency,201-500,0.393,-0.079,0.012,Low,11661.497,139.848
+1319,Client 0319,Starter,Marketing Agency,1-10,0.333,-0.841,0.126,Medium,643.691,81.406
+1321,Client 0321,Pro,Marketing Agency,201-500,0.593,-0.197,0.017,Low,18267.957,302.803
+1322,Client 0322,Starter,Hospitality,1-10,0.5,0.081,0.011,Low,935.846,10.351
+1323,Client 0323,Enterprise,Hospitality,51-200,0.641,-0.034,0.003,Low,13534.218,41.144
+1324,Client 0324,Enterprise,Professional Services,51-200,0.578,-0.123,0.005,Low,10094.642,52.947
+1326,Client 0326,Starter,Hospitality,1-10,0.5,0.819,0.016,Low,957.916,15.22
+1327,Client 0327,Starter,Construction,1-10,0.0,0.0,0.145,Medium,588.0,85.382
+1328,Client 0328,Pro,Professional Services,201-500,0.533,-0.092,0.015,Low,6876.422,101.615
+1329,Client 0329,Starter,Hospitality,1-10,0.333,-0.61,0.044,Low,653.796,28.898
+1330,Client 0330,Starter,Hospitality,1-10,1.0,-0.441,0.001,Low,859.871,0.698
+1332,Client 0332,Starter,Hospitality,11-50,0.381,-0.27,0.037,Low,806.774,29.996
+1337,Client 0337,Starter,Construction,51-200,0.143,2.0,0.067,Low,1154.893,77.223
+1339,Client 0339,Pro,Construction,11-50,0.25,-0.481,0.033,Low,2425.62,79.183
+1340,Client 0340,Pro,Marketing Agency,1-10,0.0,0.0,0.089,Low,2388.0,212.411
+1341,Client 0341,Pro,Hospitality,11-50,0.286,0.482,0.023,Low,2631.923,61.536
+1345,Client 0345,Starter,Construction,1-10,0.333,2.0,0.022,Low,619.101,13.385
+1346,Client 0346,Enterprise,Tech & SaaS,201-500,0.449,0.304,0.023,Low,19887.02,454.224
+1347,Client 0347,Starter,E-commerce,51-200,0.205,1.989,0.066,Low,1500.856,98.949
+1348,Client 0348,Pro,Marketing Agency,201-500,0.191,0.512,0.066,Low,7194.409,473.343
+1349,Client 0349,Starter,Hospitality,1-10,0.0,0.0,0.096,Low,588.0,56.636
+1350,Client 0350,Starter,Construction,11-50,0.75,-0.453,0.006,Low,1131.591,7.317
+1355,Client 0355,Starter,Professional Services,1-10,0.833,-0.508,0.002,Low,706.237,1.571
+1356,Client 0356,Starter,Hospitality,1-10,0.167,-0.915,0.047,Low,590.589,27.98
+1357,Client 0357,Pro,Construction,51-200,0.624,0.525,0.009,Low,9025.129,82.149
+1358,Client 0358,Pro,Construction,11-50,0.067,-0.059,0.12,Medium,2416.918,290.038
+1360,Client 0360,Starter,E-commerce,11-50,0.25,0.011,0.124,Medium,750.613,93.418
+1363,Client 0363,Starter,Professional Services,1-10,0.5,0.418,0.017,Low,767.71,12.71
+1364,Client 0364,Pro,Marketing Agency,11-50,0.385,-0.372,0.039,Low,3213.024,124.789
+1366,Client 0366,Pro,Hospitality,11-50,0.556,-0.305,0.007,Low,2766.541,18.291
+1369,Client 0369,Pro,Hospitality,51-200,0.5,0.46,0.011,Low,4193.232,48.007
+1370,Client 0370,Starter,Tech & SaaS,1-10,0.0,0.0,0.096,Low,588.0,56.636
+1371,Client 0371,Starter,Marketing Agency,1-10,0.667,-0.067,0.008,Low,1015.598,8.393
+1375,Client 0375,Starter,Hospitality,1-10,0.167,-0.064,0.073,Low,680.219,49.51
+1377,Client 0377,Starter,E-commerce,1-10,0.0,0.0,0.131,Medium,588.0,76.835
+1378,Client 0378,Pro,Marketing Agency,11-50,0.5,1.644,0.019,Low,2890.486,55.671
+1379,Client 0379,Pro,E-commerce,11-50,0.381,0.451,0.016,Low,3430.576,55.521
+1382,Client 0382,Pro,Tech & SaaS,11-50,0.467,-0.734,0.019,Low,2750.353,52.195
+1384,Client 0384,Starter,Marketing Agency,1-10,0.5,-0.665,0.059,Low,705.558,41.376
+1388,Client 0388,Pro,Hospitality,51-200,0.233,-0.057,0.035,Low,2872.153,99.365
+1389,Client 0389,Pro,Construction,51-200,0.574,0.922,0.006,Low,4855.245,26.715
+1390,Client 0390,Pro,Construction,51-200,0.435,-0.06,0.02,Low,4356.303,86.554
+1392,Client 0392,Pro,Construction,51-200,0.533,-0.611,0.008,Low,2641.06,21.049
+1393,Client 0393,Starter,E-commerce,51-200,0.559,0.43,0.01,Low,5291.57,50.645
+1394,Client 0394,Pro,Marketing Agency,51-200,0.246,0.258,0.035,Low,3745.083,130.334
+1395,Client 0395,Pro,Hospitality,11-50,0.556,-0.334,0.008,Low,2670.814,22.105
+1396,Client 0396,Starter,E-commerce,1-10,0.5,0.212,0.03,Low,1512.167,45.429
+1398,Client 0398,Pro,Hospitality,1-10,0.0,0.0,0.089,Low,2388.0,212.411
+1400,Client 0400,Starter,Hospitality,11-50,0.111,1.385,0.069,Low,690.121,47.28
+1401,Client 0401,Starter,Marketing Agency,11-50,0.238,0.591,0.099,Low,1240.406,122.314
+1402,Client 0402,Enterprise,E-commerce,201-500,0.316,-0.27,0.028,Low,14089.731,389.867
+1403,Client 0403,Starter,Marketing Agency,1-10,0.5,-0.229,0.035,Low,1015.604,35.307
+1404,Client 0404,Starter,Construction,11-50,0.606,0.22,0.013,Low,1994.674,25.338
+1405,Client 0405,Starter,E-commerce,1-10,0.833,-0.025,0.004,Low,1467.598,5.602
+1406,Client 0406,Pro,Hospitality,201-500,0.322,1.655,0.018,Low,3216.89,59.047
+1407,Client 0407,Pro,Tech & SaaS,11-50,0.333,-0.605,0.075,Low,2539.755,189.819
+1409,Client 0409,Starter,Marketing Agency,1-10,0.333,0.0,0.068,Low,698.995,47.348
+1410,Client 0410,Pro,Marketing Agency,51-200,0.41,0.259,0.014,Low,4888.418,70.312
+1411,Client 0411,Starter,Hospitality,51-200,0.736,0.214,0.004,Low,5480.323,23.699
+1413,Client 0413,Enterprise,E-commerce,201-500,0.67,0.15,0.003,Low,25227.572,66.996
+1414,Client 0414,Starter,E-commerce,11-50,0.667,0.434,0.007,Low,2205.055,16.15
+1415,Client 0415,Starter,Marketing Agency,11-50,0.444,-0.516,0.046,Low,1186.427,55.128
+1416,Client 0416,Pro,E-commerce,51-200,0.513,0.003,0.021,Low,3427.795,72.379
+1417,Client 0417,Starter,Marketing Agency,51-200,0.405,-0.313,0.022,Low,1881.343,41.541
+1418,Client 0418,Pro,E-commerce,11-50,0.5,-0.857,0.01,Low,2415.575,24.564
+1419,Client 0419,Enterprise,Professional Services,11-50,0.167,-0.025,0.035,Low,8583.823,303.453
+1420,Client 0420,Starter,Marketing Agency,1-10,1.0,1.609,0.004,Low,1004.942,4.431
+1424,Client 0424,Pro,Construction,51-200,0.508,0.15,0.008,Low,5179.163,43.566
+1426,Client 0426,Enterprise,Construction,201-500,0.303,-0.151,0.032,Low,10705.134,337.935
+1427,Client 0427,Pro,Hospitality,11-50,0.444,0.754,0.024,Low,3059.863,74.637
+1430,Client 0430,Starter,Tech & SaaS,11-50,0.533,0.088,0.045,Low,1711.898,76.776
+1431,Client 0431,Pro,Professional Services,51-200,0.427,0.195,0.014,Low,5409.907,76.845
+1432,Client 0432,Starter,Marketing Agency,1-10,1.0,-0.059,0.002,Low,1914.263,3.972
+1433,Client 0433,Starter,Construction,11-50,0.242,-0.632,0.102,Medium,1029.473,104.996
+1434,Client 0434,Pro,Professional Services,11-50,0.083,-0.323,0.113,Medium,2454.086,277.703
+1435,Client 0435,Starter,Hospitality,201-500,0.599,-0.176,0.016,Low,13900.841,219.886
+1436,Client 0436,Starter,Hospitality,1-10,0.167,0.185,0.093,Low,610.265,56.949
+1437,Client 0437,Starter,Construction,11-50,0.267,-0.338,0.097,Low,645.888,62.631
+1444,Client 0444,Enterprise,Hospitality,51-200,0.424,-0.029,0.021,Low,10224.216,210.848
+1445,Client 0445,Starter,E-commerce,1-10,0.333,0.056,0.043,Low,802.043,34.674
+1447,Client 0447,Starter,Construction,51-200,0.2,-0.313,0.183,Medium,918.219,168.16
+1448,Client 0448,Enterprise,Hospitality,51-200,0.175,-0.586,0.041,Low,8680.06,356.787
+1449,Client 0449,Starter,Tech & SaaS,11-50,0.333,0.181,0.079,Low,1042.795,82.272
+1450,Client 0450,Pro,E-commerce,51-200,0.188,-0.701,0.091,Low,2778.419,252.603
+1451,Client 0451,Pro,Professional Services,11-50,0.333,-0.574,0.038,Low,2468.096,94.664
+1452,Client 0452,Starter,Marketing Agency,11-50,0.667,0.102,0.009,Low,4625.722,43.26
+1453,Client 0453,Starter,E-commerce,51-200,0.621,0.739,0.006,Low,2839.866,17.092
+1456,Client 0456,Starter,Construction,11-50,0.667,0.574,0.011,Low,1102.447,12.195
+1457,Client 0457,Pro,Marketing Agency,11-50,0.733,0.718,0.002,Low,4013.786,9.773
+1459,Client 0459,Pro,Tech & SaaS,51-200,0.778,0.305,0.002,Low,10993.206,22.634
+1460,Client 0460,Starter,E-commerce,11-50,0.556,-0.227,0.023,Low,1304.876,30.011
+1462,Client 0462,Pro,Marketing Agency,51-200,0.419,-0.059,0.018,Low,8651.248,155.864
+1463,Client 0463,Starter,Construction,11-50,0.394,-0.297,0.038,Low,1044.271,39.468
+1465,Client 0465,Pro,E-commerce,51-200,0.304,0.089,0.026,Low,7350.938,188.94
+1467,Client 0467,Pro,Marketing Agency,51-200,0.567,0.799,0.006,Low,6623.908,40.402
+1468,Client 0468,Starter,Hospitality,51-200,0.017,-0.681,0.127,Medium,595.071,75.618
+1469,Client 0469,Starter,Professional Services,11-50,0.556,0.582,0.025,Low,1268.58,31.27
+1472,Client 0472,Starter,Hospitality,11-50,0.0,0.0,0.096,Low,588.0,56.636
+1473,Client 0473,Pro,Marketing Agency,51-200,0.439,0.157,0.016,Low,3970.79,64.982
+1474,Client 0474,Starter,E-commerce,11-50,0.917,-0.563,0.003,Low,1883.3,6.305
+1475,Client 0475,Pro,Tech & SaaS,11-50,0.524,0.204,0.009,Low,3149.457,29.039
+1476,Client 0476,Enterprise,E-commerce,11-50,0.074,2.0,0.093,Low,8485.916,793.075
+1477,Client 0477,Pro,Marketing Agency,11-50,0.519,-0.122,0.008,Low,3258.956,26.517
+1478,Client 0478,Starter,Professional Services,11-50,1.0,-0.023,0.002,Low,1660.628,2.979
+1480,Client 0480,Starter,Marketing Agency,1-10,0.0,0.0,0.133,Medium,588.0,78.097
+1482,Client 0482,Pro,Marketing Agency,1-10,0.667,-0.286,0.008,Low,2629.73,22.057
+1484,Client 0484,Pro,Marketing Agency,201-500,0.185,0.381,0.091,Low,4746.058,430.427
+1486,Client 0486,Pro,Marketing Agency,11-50,0.222,2.0,0.073,Low,2567.748,186.34
+1487,Client 0487,Starter,E-commerce,11-50,0.533,1.02,0.022,Low,1447.045,31.332
+1488,Client 0488,Enterprise,Professional Services,11-50,0.8,0.186,0.001,Low,9163.983,12.048
+1489,Client 0489,Pro,Tech & SaaS,201-500,0.167,1.315,0.066,Low,4067.062,266.886
+1490,Client 0490,Pro,Tech & SaaS,51-200,0.424,0.975,0.016,Low,8818.533,138.289
+1492,Client 0492,Pro,Construction,1-10,0.5,2.0,0.008,Low,2457.87,20.496
+1493,Client 0493,Starter,Marketing Agency,51-200,0.526,0.425,0.051,Low,6090.105,313.337
+1496,Client 0496,Pro,E-commerce,1-10,1.0,2.0,0.001,Low,3377.865,1.76
+1499,Client 0499,Starter,Construction,11-50,0.333,2.0,0.023,Low,1040.994,23.719
+1500,Client 0500,Starter,Tech & SaaS,1-10,0.5,2.0,0.024,Low,1255.47,29.508
+1503,Client 0503,Enterprise,Hospitality,51-200,0.271,0.01,0.021,Low,9594.058,197.654
+1504,Client 0504,Starter,Professional Services,11-50,0.333,-0.622,0.06,Low,677.061,40.687
+1507,Client 0507,Starter,Marketing Agency,11-50,0.778,0.709,0.004,Low,2913.624,10.876
+1508,Client 0508,Starter,Hospitality,11-50,0.133,-0.694,0.109,Medium,595.468,64.785
+1509,Client 0509,Starter,Hospitality,1-10,0.333,-0.73,0.036,Low,594.134,21.584
+1511,Client 0511,Pro,Construction,51-200,0.048,-0.92,0.161,Medium,2401.432,386.248
+1512,Client 0512,Pro,Tech & SaaS,51-200,0.295,0.245,0.04,Low,6415.234,258.296
+1513,Client 0513,Pro,Construction,1-10,0.0,-1.0,0.351,High,2388.0,837.097
+1516,Client 0516,Pro,Professional Services,11-50,0.917,1.095,0.003,Low,3303.686,9.269
+1517,Client 0517,Pro,Professional Services,1-10,0.167,2.0,0.063,Low,2433.424,152.535
+1520,Client 0520,Pro,Tech & SaaS,11-50,0.067,-0.565,0.164,Medium,2400.565,393.804
+1521,Client 0521,Enterprise,Marketing Agency,11-50,0.5,-0.428,0.014,Low,8601.992,120.663
+1522,Client 0522,Starter,E-commerce,11-50,0.367,0.788,0.023,Low,1252.288,28.43
+1523,Client 0523,Starter,E-commerce,1-10,1.0,1.565,0.001,Low,997.622,0.889
+1524,Client 0524,Pro,Construction,11-50,0.0,0.0,0.089,Low,2388.0,212.411
+1525,Client 0525,Pro,Professional Services,11-50,0.0,0.0,0.168,Medium,2388.0,400.65
+1526,Client 0526,Starter,Construction,11-50,0.0,-1.0,0.191,Medium,588.0,112.368
+1527,Client 0527,Starter,Marketing Agency,1-10,0.5,-0.554,0.013,Low,766.51,9.919
+1528,Client 0528,Pro,Construction,201-500,0.865,0.043,0.001,Low,7736.253,11.336
+1529,Client 0529,Pro,Marketing Agency,1-10,0.333,0.128,0.029,Low,2549.038,73.295
+1530,Client 0530,Starter,Marketing Agency,11-50,0.385,-0.061,0.025,Low,1648.325,41.651
+1531,Client 0531,Starter,Hospitality,1-10,0.167,-0.85,0.159,Medium,608.664,96.503
+1532,Client 0532,Starter,Construction,1-10,0.5,-0.07,0.008,Low,618.643,5.198
+1534,Client 0534,Enterprise,Professional Services,51-200,0.138,0.606,0.063,Low,9832.622,623.157
+1535,Client 0535,Starter,Hospitality,51-200,0.232,-0.267,0.053,Low,961.827,51.414
+1537,Client 0537,Pro,Professional Services,1-10,0.0,0.0,0.089,Low,2388.0,212.411
+1538,Client 0538,Starter,Hospitality,11-50,0.133,-0.684,0.103,Medium,760.087,78.613
+1540,Client 0540,Pro,E-commerce,11-50,0.424,0.886,0.013,Low,3198.571,41.222
+1541,Client 0541,Pro,Hospitality,201-500,0.186,0.002,0.044,Low,3065.902,136.14
+1542,Client 0542,Pro,Hospitality,11-50,0.444,-0.489,0.028,Low,2774.327,77.729
+1544,Client 0544,Starter,Hospitality,51-200,0.438,1.042,0.014,Low,3846.931,53.866
+1545,Client 0545,Pro,Marketing Agency,51-200,0.493,0.342,0.024,Low,5215.295,123.956
+1546,Client 0546,Pro,Construction,11-50,0.667,0.716,0.004,Low,4062.76,16.235
+1547,Client 0547,Starter,Marketing Agency,1-10,0.167,-0.628,0.176,Medium,630.052,110.695
+1548,Client 0548,Starter,E-commerce,11-50,0.733,-0.363,0.01,Low,1510.814,15.744
+1550,Client 0550,Starter,Professional Services,1-10,0.5,0.575,0.018,Low,804.296,14.869
+1552,Client 0552,Starter,Marketing Agency,11-50,0.75,2.0,0.004,Low,994.095,4.377
+1553,Client 0553,Pro,Professional Services,1-10,1.0,0.011,0.001,Low,4054.783,2.627
+1554,Client 0554,Pro,Construction,1-10,0.5,0.141,0.008,Low,3113.886,25.948
+1555,Client 0555,Starter,E-commerce,1-10,1.0,0.183,0.001,Low,1759.802,1.584
+1556,Client 0556,Starter,Hospitality,1-10,0.5,1.417,0.023,Low,949.515,21.833
+1557,Client 0557,Pro,Construction,201-500,0.113,0.719,0.077,Low,3009.253,230.212
+1559,Client 0559,Starter,Tech & SaaS,1-10,0.833,-0.135,0.007,Low,1249.767,8.977
+1561,Client 0561,Starter,E-commerce,11-50,0.333,1.239,0.154,Medium,934.955,144.064
+1562,Client 0562,Starter,Construction,1-10,0.333,-0.779,0.089,Low,649.196,57.575
+1563,Client 0563,Enterprise,Construction,11-50,0.1,-0.51,0.054,Low,8447.56,455.784
+1565,Client 0565,Pro,Construction,1-10,0.0,0.0,0.112,Medium,2388.0,268.144
+1568,Client 0568,Pro,E-commerce,11-50,0.25,-0.468,0.046,Low,2539.525,116.993
+1569,Client 0569,Pro,E-commerce,11-50,0.267,-0.27,0.052,Low,2830.356,146.715
+1570,Client 0570,Enterprise,Marketing Agency,11-50,1.0,1.719,0.001,Low,9151.308,8.343
+1575,Client 0575,Starter,Marketing Agency,11-50,0.417,1.374,0.017,Low,1351.351,22.526
+1576,Client 0576,Starter,E-commerce,1-10,0.833,0.341,0.01,Low,1282.791,12.727
+1577,Client 0577,Starter,Construction,11-50,0.542,-0.139,0.009,Low,1914.525,17.565
+1578,Client 0578,Pro,Professional Services,11-50,0.0,-1.0,0.103,Medium,2388.0,246.532
+1579,Client 0579,Pro,E-commerce,51-200,0.542,-0.277,0.012,Low,6833.819,80.041
+1582,Client 0582,Starter,Professional Services,51-200,0.654,-0.17,0.007,Low,6251.47,45.407
+1583,Client 0583,Starter,Professional Services,1-10,0.0,0.0,0.096,Low,588.0,56.636
+1585,Client 0585,Pro,Construction,1-10,1.0,0.463,0.002,Low,2589.815,4.269
+1586,Client 0586,Pro,Construction,51-200,0.222,0.409,0.035,Low,2870.561,99.876
+1590,Client 0590,Starter,Construction,11-50,0.389,0.225,0.018,Low,1025.253,18.651
+1593,Client 0593,Pro,E-commerce,201-500,0.205,-0.2,0.109,Medium,5413.316,588.922
+1594,Client 0594,Pro,Tech & SaaS,11-50,0.25,0.195,0.069,Low,2776.432,191.148
+1595,Client 0595,Starter,Marketing Agency,11-50,0.25,-0.325,0.053,Low,739.797,39.264
+1596,Client 0596,Pro,Hospitality,11-50,0.0,0.0,0.102,Medium,2388.0,244.46
+1597,Client 0597,Starter,Hospitality,1-10,0.333,-0.515,0.048,Low,624.074,29.997
+1600,Client 0600,Pro,Professional Services,11-50,0.5,-0.581,0.01,Low,2733.299,26.504
+1601,Client 0601,Pro,Tech & SaaS,51-200,0.508,-0.233,0.013,Low,8121.093,109.188
+1602,Client 0602,Starter,Hospitality,51-200,0.404,0.136,0.018,Low,3175.526,56.465
+1605,Client 0605,Starter,Marketing Agency,1-10,0.333,-0.652,0.026,Low,642.71,16.751
+1606,Client 0606,Pro,Professional Services,1-10,0.0,0.0,0.161,Medium,2388.0,383.678
+1607,Client 0607,Starter,Hospitality,11-50,0.455,1.024,0.017,Low,1537.376,25.841
+1609,Client 0609,Enterprise,Construction,201-500,0.614,0.27,0.004,Low,15284.031,59.752
+1610,Client 0610,Starter,E-commerce,1-10,1.0,0.904,0.002,Low,2833.198,6.107
+1612,Client 0612,Enterprise,E-commerce,51-200,0.167,-0.133,0.089,Low,8765.488,782.51
+1613,Client 0613,Pro,Construction,51-200,0.139,-0.768,0.107,Medium,2478.684,265.888
+1614,Client 0614,Starter,Marketing Agency,11-50,0.593,-0.201,0.009,Low,2221.551,20.002
+1615,Client 0615,Pro,Professional Services,1-10,0.333,0.433,0.029,Low,2517.695,71.845
+1618,Client 0618,Starter,Professional Services,1-10,1.0,0.474,0.002,Low,1529.067,3.579
+1619,Client 0619,Pro,Tech & SaaS,51-200,0.583,-0.296,0.009,Low,4158.106,38.964
+1620,Client 0620,Enterprise,Tech & SaaS,51-200,0.183,-0.255,0.035,Low,8991.206,315.738
